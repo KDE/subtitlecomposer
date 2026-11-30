@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: subtitlecomposer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 03:11+0000\n"
-"PO-Revision-Date: 2024-07-07 10:34+0200\n"
+"PO-Revision-Date: 2026-11-29 16:25+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.3.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: src/actions/kcodecactionext.cpp:29
 #, kde-format
@@ -526,10 +526,9 @@ msgid "Change Class Tag"
 msgstr "კლასის ჭდის შეცვლა"
 
 #: src/application_actions.cpp:395
-#, fuzzy, kde-format
-#| msgid "Change text color of selected lines"
+#, kde-format
 msgid "Change CSS class of selected lines"
-msgstr "მონიშნული ხაზების ტექსტის ფერის შეცვლა"
+msgstr "მონიშნული ხაზების CSS კლასის შეცვლა"
 
 #: src/application_actions.cpp:403 src/gui/currentlinewidget.cpp:314
 #, kde-format
@@ -537,10 +536,9 @@ msgid "Change Voice Tag"
 msgstr "ხმის ჭდის შეცვლა"
 
 #: src/application_actions.cpp:404
-#, fuzzy, kde-format
-#| msgid "Change text color of selected lines"
+#, kde-format
 msgid "Change voice actor of selected lines"
-msgstr "მონიშნული ხაზების ტექსტის ფერის შეცვლა"
+msgstr "მონიშნული ხაზების გამხმოვანებლის შეცვლა"
 
 #: src/application_actions.cpp:411
 #, kde-format
@@ -1378,16 +1376,14 @@ msgid "Change Lines Text Color"
 msgstr "ხაზების ტექსტის ფერის შეცვლა"
 
 #: src/core/subtitle.cpp:1330
-#, fuzzy, kde-format
-#| msgid "Change Class Tag"
+#, kde-format
 msgid "Change Lines Class Tag"
-msgstr "კლასის ჭდის შეცვლა"
+msgstr "ხაზების კლასის ჭდის შეცვლა"
 
 #: src/core/subtitle.cpp:1347
-#, fuzzy, kde-format
-#| msgid "Change Voice Tag"
+#, kde-format
 msgid "Change Lines Voice Tag"
-msgstr "ხმის ჭდის შეცვლა"
+msgstr "ხაზების ხმის ჭდის შეცვლა"
 
 #: src/core/subtitle.cpp:1360
 #, kde-format
@@ -1964,7 +1960,7 @@ msgstr "ვიდეოს სიგრძეზე დაყენება"
 #, kde-format
 msgctxt "%p is the percent value, % is the percent sign"
 msgid "%p%"
-msgstr ""
+msgstr "%p%"
 
 #: src/dialogs/removelinesdialog.cpp:13
 #, kde-format
@@ -2364,18 +2360,16 @@ msgid "Text Color"
 msgstr "ტექსტის ფერი"
 
 #: src/gui/treeview/richlineedit.cpp:161 src/widgets/simplerichtextedit.cpp:461
-#, fuzzy, kde-format
-#| msgid "Change Class Tag"
+#, kde-format
 msgctxt "@action:inmenu Change Class Tag"
 msgid "Class Tag"
-msgstr "კლასის ჭდის შეცვლა"
+msgstr "კლასის ჭდე"
 
 #: src/gui/treeview/richlineedit.cpp:168 src/widgets/simplerichtextedit.cpp:467
-#, fuzzy, kde-format
-#| msgid "Change Voice Tag"
+#, kde-format
 msgctxt "@action:inmenu Change Voice Tag"
 msgid "Voice Tag"
-msgstr "ხმის ჭდის შეცვლა"
+msgstr "ხმის ჭდე"
 
 #: src/gui/waveform/waveformwidget.cpp:116
 #, kde-format
