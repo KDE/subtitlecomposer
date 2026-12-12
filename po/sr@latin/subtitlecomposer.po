@@ -1,16 +1,15 @@
-# translation of subtitlecomposer.po to Serbian
-# This file is put in the public domain.
-#
+# Translation of subtitlecomposer.po into Serbian.
 # Slobodan Simic <simicsl@verat.net>, 2008, 2009.
 # Sergio Pistone <sergio_pistone@yahoo,com.ar>, 2009.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2020.
 msgid ""
 msgstr ""
 "Project-Id-Version: subtitlecomposer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 03:11+0000\n"
-"PO-Revision-Date: 2019-10-27 09:15\n"
-"Last-Translator: Sergio Pistone <sergio_pistone@yahoo,com.ar>\n"
-"Language-Team: American English <kde-i18n-doc@kde.org>\n"
+"PO-Revision-Date: 2020-06-18 16:15+0200\n"
+"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -19,7 +18,7 @@ msgstr ""
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: crowdin.com\n"
 "X-Crowdin-Project: subtitlecomposer\n"
-"X-Crowdin-Language: sr-CS\n"
+"X-Crowdin-Language: sr\n"
 "X-Crowdin-File: subtitlecomposer.pot\n"
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
@@ -95,20 +94,22 @@ msgid "Play"
 msgstr "Pusti"
 
 #: src/application.cpp:1177
-#, fuzzy, kde-format
+#, kde-format
 msgid "Seek backwards 1 second"
 msgid_plural "Seek backwards %1 seconds"
 msgstr[0] "Traži unazad %1 sekundu"
 msgstr[1] "Traži unazad %1 sekunde"
 msgstr[2] "Traži unazad %1 sekundi"
+msgstr[3] "Traži unazad %1 sekundu"
 
 #: src/application.cpp:1178
-#, fuzzy, kde-format
+#, kde-format
 msgid "Seek forwards 1 second"
 msgid_plural "Seek forwards %1 seconds"
 msgstr[0] "Traži unapred %1 sekundu"
 msgstr[1] "Traži unapred %1 sekunde"
 msgstr[2] "Traži unapred %1 sekundi"
+msgstr[3] "Traži unapred %1 sekundu"
 
 #: src/application.cpp:1181 src/application.cpp:1185
 #, kde-format
@@ -1537,36 +1538,40 @@ msgid "Has no translation text."
 msgstr "Nema prevedenog teksta."
 
 #: src/core/subtitleline.cpp:102
-#, fuzzy, kde-format
+#, kde-format
 msgid "Has too many characters in primary text (1 char)."
 msgid_plural "Has too many characters in primary text (%1 chars)."
 msgstr[0] "Ima previše znakova u glavnom tekstu (%1 znak)."
 msgstr[1] "Ima previše znakova u glavnom tekstu (%1 znaka)."
 msgstr[2] "Ima previše znakova u glavnom tekstu (%1 znakova)."
+msgstr[3] "Ima previše znakova u glavnom tekstu (%1 znak)."
 
 #: src/core/subtitleline.cpp:103
-#, fuzzy, kde-format
+#, kde-format
 msgid "Has too many characters in translation text (1 char)."
 msgid_plural "Has too many characters in translation text (%1 chars)."
 msgstr[0] "Ima previše znakova u prevedenom tekstu (%1 znak)."
 msgstr[1] "Ima previše znakova u prevedenom tekstu (%1 znaka)."
 msgstr[2] "Ima previše znakova u prevedenom tekstu (%1 znakova)."
+msgstr[3] "Ima previše znakova u prevedenom tekstu (%1 znak)."
 
 #: src/core/subtitleline.cpp:104
-#, fuzzy, kde-format
+#, kde-format
 msgid "Has too many lines in primary text (1 line)."
 msgid_plural "Has too many lines in primary text (%1 lines)."
 msgstr[0] "Ima previše redova u glavnom tekstu (%1 red)."
 msgstr[1] "Ima previše redova u glavnom tekstu (%1 reda)."
 msgstr[2] "Ima previše redova u glavnom tekstu (%1 redova)."
+msgstr[3] "Ima previše redova u glavnom tekstu (%1 red)."
 
 #: src/core/subtitleline.cpp:105
-#, fuzzy, kde-format
+#, kde-format
 msgid "Has too many lines in translation text (1 line)."
 msgid_plural "Has too many lines in translation text (%1 lines)."
 msgstr[0] "Ima previše redova u prevedenom tekstu (%1 red)."
 msgstr[1] "Ima previše redova u prevedenom tekstu (%1 reda)."
 msgstr[2] "Ima previše redova u prevedenom tekstu (%1 redova)."
+msgstr[3] "Ima previše redova u prevedenom tekstu (%1 red)."
 
 #: src/core/subtitleline.cpp:106
 #, fuzzy, kde-format
@@ -1610,56 +1615,62 @@ msgid ""
 msgstr "Ima veliko slovo nakon crtice za novi red u prevedenom tekstu."
 
 #: src/core/subtitleline.cpp:114
-#, fuzzy, kde-format
+#, kde-format
 msgid "Has too long duration per character in primary text (1 msec/char)."
 msgid_plural ""
 "Has too long duration per character in primary text (%1 msecs/char)."
 msgstr[0] "Ima predugo trajanje po znaku u glavnom tekstu (%1 ms/znaku)."
 msgstr[1] "Ima predugo trajanje po znaku u glavnom tekstu (%1 ms/znaku)."
 msgstr[2] "Ima predugo trajanje po znaku u glavnom tekstu (%1 ms/znaku)."
+msgstr[3] "Ima predugo trajanje po znaku u glavnom tekstu (%1 ms/znaku)."
 
 #: src/core/subtitleline.cpp:115
-#, fuzzy, kde-format
+#, kde-format
 msgid "Has too long duration per character in translation text (1 msec/char)."
 msgid_plural ""
 "Has too long duration per character in translation text (%1 msecs/char)."
 msgstr[0] "Ima predugo trajanje po znaku u prevedenom tekstu (%1 ms/znaku)."
 msgstr[1] "Ima predugo trajanje po znaku u prevedenom tekstu (%1 ms/znaku)."
 msgstr[2] "Ima predugo trajanje po znaku u prevedenom tekstu (%1 ms/znaku)."
+msgstr[3] "Ima predugo trajanje po znaku u prevedenom tekstu (%1 ms/znaku)."
 
 #: src/core/subtitleline.cpp:116
-#, fuzzy, kde-format
+#, kde-format
 msgid "Has too short duration per character in primary text (1 msec/char)."
 msgid_plural ""
 "Has too short duration per character in primary text (%1 msecs/char)."
 msgstr[0] "Ima prekratko trajanje po znaku u glavnom tekstu (%1 ms/znaku)."
 msgstr[1] "Ima prekratko trajanje po znaku u glavnom tekstu (%1 ms/znaku)."
 msgstr[2] "Ima prekratko trajanje po znaku u glavnom tekstu (%1 ms/znaku)."
+msgstr[3] "Ima prekratko trajanje po znaku u glavnom tekstu (%1 ms/znaku)."
 
 #: src/core/subtitleline.cpp:117
-#, fuzzy, kde-format
+#, kde-format
 msgid "Has too short duration per character in translation text (1 msec/char)."
 msgid_plural ""
 "Has too short duration per character in translation text (%1 msecs/char)."
 msgstr[0] "Ima prekratko trajanje po znaku u prevedenom tekstu (%1 ms/znaku)."
 msgstr[1] "Ima prekratko trajanje po znaku u prevedenom tekstu (%1 ms/znaku)."
 msgstr[2] "Ima prekratko trajanje po znaku u prevedenom tekstu (%1 ms/znaku)."
+msgstr[3] "Ima prekratko trajanje po znaku u prevedenom tekstu (%1 ms/znaku)."
 
 #: src/core/subtitleline.cpp:118
-#, fuzzy, kde-format
+#, kde-format
 msgid "Has too long duration (1 msec)."
 msgid_plural "Has too long duration (%1 msecs)."
 msgstr[0] "Ima predugo trajanje (%1 ms)."
 msgstr[1] "Ima predugo trajanje (%1 ms)."
 msgstr[2] "Ima predugo trajanje (%1 ms)."
+msgstr[3] "Ima predugo trajanje (%1 ms)."
 
 #: src/core/subtitleline.cpp:119
-#, fuzzy, kde-format
+#, kde-format
 msgid "Has too short duration (1 msec)."
 msgid_plural "Has too short duration (%1 msecs)."
 msgstr[0] "Ima prekratko trajanje (%1 ms)."
 msgstr[1] "Ima prekratko trajanje (%1 ms)."
 msgstr[2] "Ima prekratko trajanje (%1 ms)."
+msgstr[3] "Ima prekratko trajanje (%1 ms)."
 
 #: src/core/subtitleline.cpp:120
 #, kde-format
@@ -2992,185 +3003,3 @@ msgstr "Automatska provera pravopisa"
 #, kde-format
 msgid "Allow Tabulations"
 msgstr "Dozvoli tabulacije"
-
-#~ msgid "Sort..."
-#~ msgstr "Poređaj..."
-
-#~ msgid "Sort lines based on their show time"
-#~ msgstr "Poređaj redove na osnovu vremena pojavljivanja"
-
-#~ msgid "Adjust to Video Position (Anchor Last Line)"
-#~ msgstr "Podesi na poziciju videa (usidri poslednji red)"
-
-#~ msgid ""
-#~ "Set current line to video position by fixing the last line and linearly "
-#~ "adjusting the other ones"
-#~ msgstr ""
-#~ "Postavlja tekući red na poziciju videa fiksirajući poslednji red i "
-#~ "linearno podešavajući ostale"
-
-#~ msgid "Adjust to Video Position (Anchor First Line)"
-#~ msgstr "Podesi na poziciju videa (usidri prvi red)"
-
-#~ msgid ""
-#~ "Set current line to video position by fixing the first line and linearly "
-#~ "adjusting the other ones"
-#~ msgstr ""
-#~ "Postavlja tekući red na poziciju videa fiksirajući prvi red i linearno "
-#~ "podešavajući ostale"
-
-#~ msgid "Can not perform sort on selection with multiple ranges."
-#~ msgstr "Ne mogu da uradim razvrstavanje izbora sa višestrukim opsezima."
-
-#~ msgid "Translating text (%1 to %2)..."
-#~ msgstr "Prevodim tekst (%1 u %2)..."
-
-#~ msgid "Translating primary text (%1 to %2)..."
-#~ msgstr "Prevodim glavni tekst (%1 u %2)..."
-
-#~ msgid "Translating secondary text (%1 to %2)..."
-#~ msgstr "Prevodim sekundarni tekst (%1 u %2)..."
-
-#~ msgid ""
-#~ "Unable to perform texts synchronization (sent and received lines count do "
-#~ "not match)."
-#~ msgstr ""
-#~ "Ne mogu da uradim usklađivanje tekstova (broj poslatih i primljenih "
-#~ "redova nije isti)."
-
-#~ msgid "Translate Primary Text"
-#~ msgstr "Prevedi glavni tekst"
-
-#~ msgid "Translate Secondary Text"
-#~ msgstr "Prevedi sekundarni tekst"
-
-#~ msgid ""
-#~ "There was an error performing the translation:\n"
-#~ "\n"
-#~ "%1"
-#~ msgstr ""
-#~ "Greška tokom prevođenja:\n"
-#~ "\n"
-#~ "%1"
-
-#~ msgid ""
-#~ "Continuing would result in loss of timing information for some lines.\n"
-#~ "Are you sure you want to continue?"
-#~ msgstr ""
-#~ "Nastavljanje će dovesti do gubitka vremena na nekim redovima.\n"
-#~ "Želite li da nastavite?"
-
-#~ msgid "modified"
-#~ msgstr "izmenjen"
-
-#~ msgid "Maximum number of characters:"
-#~ msgstr "Maksimalan broj znakova:"
-
-#~ msgid "Maximum number of lines:"
-#~ msgstr "Maksimalan broj redova:"
-
-#~ msgid "Maximum duration:"
-#~ msgstr "Maksimalno trajanje:"
-
-#~ msgid "Minimum duration:"
-#~ msgstr "Minimalno trajanje:"
-
-#~ msgid "Automatically clear fixed errors"
-#~ msgstr "Automatski očisti sređene greške"
-
-#~ msgid "Set Lines Style"
-#~ msgstr "Postavi stil redova"
-
-#~ msgid "Set Line Texts"
-#~ msgstr "Postavi tekst reda"
-
-#~ msgid "Current line:"
-#~ msgstr "Tekući red:"
-
-#, fuzzy
-#~ msgid "1 character"
-#~ msgid_plural "%1 characters"
-#~ msgstr[0] "%1 znak"
-#~ msgstr[1] "%1 znaka"
-#~ msgstr[2] "%1 znakova"
-
-#~ msgid "Sergio Pistone"
-#~ msgstr "Serđo Pistone (Sergio Pistone)"
-
-#~ msgid "Open location as primary subtitle"
-#~ msgstr "Otvori lokaciju kao glavni titl"
-
-#~ msgid "Open location as translation subtitle"
-#~ msgstr "Otvori lokaciju kao prevedeni titl"
-
-#~ msgid "Installed Scripts"
-#~ msgstr "Instalirane skripte"
-
-#~ msgid "Scripts Manager"
-#~ msgstr "Menadžer skripti"
-
-#~ msgid "Creates a new script file."
-#~ msgstr "Pravi novi fajl skripte."
-
-#~ msgid "Create..."
-#~ msgstr "Napravi..."
-
-#~ msgid "Copies an existing script from a specified location."
-#~ msgstr "Kopira postojeću skriptu sa navedene lokacije."
-
-#~ msgid "Add..."
-#~ msgstr "Dodaj..."
-
-#~ msgid "Sends the selected script to the trash."
-#~ msgstr "Šalje izabranu skriptu u smeće."
-
-#~ msgid "Opens the selected script with an external editor."
-#~ msgstr "Otvara izabranu skriptu u spoljašnjem uređivaču."
-
-#~ msgid "Executes the selected script."
-#~ msgstr "Izvršava izabranu skriptu."
-
-#~ msgid "Run"
-#~ msgstr "Pokreni"
-
-#~ msgid "Reloads the installed scripts list."
-#~ msgstr "Osvežava spisak instaliranih skripti."
-
-#~ msgid "Refresh"
-#~ msgstr "Osveži"
-
-#~ msgid "&File"
-#~ msgstr "&Fajl"
-
-#~ msgid "&Edit"
-#~ msgstr "&Uređivanje"
-
-#~ msgid "&Texts"
-#~ msgstr "&Tekstovi"
-
-#~ msgid "St&yles"
-#~ msgstr "&Stilovi"
-
-#~ msgid "T&imes"
-#~ msgstr "V&remena"
-
-#~ msgid "E&rrors"
-#~ msgstr "&Greške"
-
-#~ msgid "T&ools"
-#~ msgstr "A&latke"
-
-#~ msgid "Main Toolbar"
-#~ msgstr "Glavna traka alatki"
-
-#~ msgid "Automatic"
-#~ msgstr "Automatski"
-
-#~ msgid "Unexpected contents received from translation service"
-#~ msgstr "Neočekivan sadržaj je primljen od servisa za prevođenje"
-
-#~ msgid "Undo"
-#~ msgstr "Opozovi"
-
-#~ msgid "Redo"
-#~ msgstr "Ponovi"
