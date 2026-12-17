@@ -1297,7 +1297,8 @@ msgstr "Textes"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_MaxLines)
 #: src/configs/errorsconfigwidget.ui:23
-#, kde-format
+#, fuzzy, kde-format
+#| msgid " lines"
 msgid " lines"
 msgstr " lignes"
 
@@ -1311,25 +1312,29 @@ msgstr " caractères"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/configs/errorsconfigwidget.ui:56
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Maximum number of characters:"
 msgid "Maximum number of characters:"
 msgstr "Nombre maximum de caractères :"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_MaxCharactersPerLine)
 #: src/configs/errorsconfigwidget.ui:63
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Maximum number of characters per line:"
 msgid "Maximum number of characters per line:"
 msgstr "Nombre maximum de caractères par ligne :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/configs/errorsconfigwidget.ui:70
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Maximum number of lines:"
 msgid "Maximum number of lines:"
 msgstr "Nombre maximum de lignes :"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_grpQuickActions)
 #: src/configs/errorsconfigwidget.ui:80
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Absolute Durations"
 msgid "Absolute Durations"
 msgstr "Durées absolues"
 
@@ -1348,27 +1353,31 @@ msgstr "Durées absolues"
 #: src/configs/generalconfigwidget.ui:154
 #: src/configs/generalconfigwidget.ui:173
 #: src/configs/generalconfigwidget.ui:183
-#, kde-format
+#, fuzzy, kde-format
+#| msgid " msec"
 msgid " msec"
 msgstr " ms"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #. i18n: ectx: property (text), widget (QLabel, lab_MaxDurationPerCharacter)
 #: src/configs/errorsconfigwidget.ui:109 src/configs/errorsconfigwidget.ui:191
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Maximum duration:"
 msgid "Maximum duration:"
 msgstr "Durée maximale :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #. i18n: ectx: property (text), widget (QLabel, lab_MinDurationPerCharacter)
 #: src/configs/errorsconfigwidget.ui:116 src/configs/errorsconfigwidget.ui:171
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Minimum duration:"
 msgid "Minimum duration:"
 msgstr "Durée minimale :"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: src/configs/errorsconfigwidget.ui:126
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Relative Durations"
 msgid "Relative Durations"
 msgstr "Durées relatives"
 
@@ -1377,7 +1386,8 @@ msgstr "Durées relatives"
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_IdealDurationPerCharacter)
 #: src/configs/errorsconfigwidget.ui:132 src/configs/errorsconfigwidget.ui:158
 #: src/configs/errorsconfigwidget.ui:205
-#, kde-format
+#, fuzzy, kde-format
+#| msgid " ms/char"
 msgid " ms/char"
 msgstr " ms / caractère"
 
@@ -1386,119 +1396,138 @@ msgstr " ms / caractère"
 #. i18n: ectx: property (suffix), widget (QSpinBox, alt_IdealDurationPerCharacter)
 #: src/configs/errorsconfigwidget.ui:145 src/configs/errorsconfigwidget.ui:178
 #: src/configs/errorsconfigwidget.ui:218
-#, kde-format
+#, fuzzy, kde-format
+#| msgid " ch/sec"
 msgid " ch/sec"
 msgstr " ch / sec"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_IdealDurationPerCharacter)
 #: src/configs/errorsconfigwidget.ui:198
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Ideal duration:"
 msgid "Ideal duration:"
 msgstr "Durée idéale :"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: src/configs/errorsconfigwidget.ui:234
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Behavior"
 msgid "Behavior"
 msgstr "Comportement"
 
 #. i18n: ectx: label, entry (AutoClearFixed), group (Error Check)
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutoClearFixed)
 #: src/configs/errorsconfigwidget.ui:240 src/scconfig.kcfg:90
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Automatically clear fixed errors"
 msgid "Automatically clear fixed errors"
 msgstr "Effacer automatiquement les erreurs corrigées"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_grpGeneral)
 #: src/configs/generalconfigwidget.ui:17 src/configs/playerconfigwidget.ui:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "General"
 msgid "General"
 msgstr "Général"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutomaticVideoLoad)
 #: src/configs/generalconfigwidget.ui:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Automatically load video file when opening a subtitle"
 msgid "Automatically load video file when opening a subtitle"
 msgstr ""
 "Charger automatiquement le fichier vidéo à l'ouverture d'un sous-titrage"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_DefaultSubtitlesEncoding)
 #: src/configs/generalconfigwidget.ui:33
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Defau&lt subtitles encoding:"
 msgid "Defau&lt subtitles encoding:"
 msgstr "Encodage des sous-titres par dé&faut :"
 
 #. i18n: ectx: property (currentText), widget (QComboBox, kcfg_TextLineBreak)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_TextLineBreak)
 #: src/configs/generalconfigwidget.ui:43 src/configs/generalconfigwidget.ui:47
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "UNIX (LF)"
 msgid "UNIX (LF)"
 msgstr "UNIX (LF)"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_TextLineBreak)
 #: src/configs/generalconfigwidget.ui:52
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Windows (CRLF)"
 msgid "Windows (CRLF)"
 msgstr "Windows (CRLF)"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_TextLineBreak)
 #: src/configs/generalconfigwidget.ui:57
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Macintosh (CR)"
 msgid "Macintosh (CR)"
 msgstr "Macintosh (CR)"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_TextLineBreak)
 #: src/configs/generalconfigwidget.ui:65
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Line break character:"
 msgid "Line break character:"
 msgstr "Caractère de saut de ligne :"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_grpSubtitleLine)
 #: src/configs/generalconfigwidget.ui:78
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitle Line"
 msgid "Subtitle Line"
 msgstr "Ligne de sous-titres"
 
 #. i18n: ectx: property (text), widget (QLabel, label_LineDuration)
 #: src/configs/generalconfigwidget.ui:84
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Default subtitle line duration:"
 msgid "Default subtitle line duration:"
 msgstr "Durée par défaut d'une ligne de sous-titres :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/configs/generalconfigwidget.ui:94
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "On double click, &jump to show time minus:"
 msgid "On double click, &jump to show time minus:"
 msgstr ""
 "Au double-clic sur un sous-titre, &aller à l'instant d'affichage moins :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_LinePause)
 #: src/configs/generalconfigwidget.ui:104
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Default pause between subtitle lines:"
 msgid "Default pause between subtitle lines:"
 msgstr "Pause par défaut entre deux lignes de sous-titres :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: src/configs/generalconfigwidget.ui:144
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Ju&mp to prev/next line offset:"
 msgid "Ju&mp to prev/next line offset:"
 msgstr "Aller a&u décalage de ligne suivant / précédent :"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_grpQuickActions)
 #: src/configs/generalconfigwidget.ui:167
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Quick Actions"
 msgid "Quick Actions"
 msgstr "Actions rapides"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #: src/configs/generalconfigwidget.ui:193
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Compensation for captured &video times:"
 msgid "Compensation for captured &video times:"
 msgstr "Compensation pour les temps de capture &vidéo :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: src/configs/generalconfigwidget.ui:203
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Ti&me shift for selected lines:"
 msgid "Ti&me shift for selected lines:"
 msgstr "Te&mps de décalage des lignes sélectionnées :"
 
@@ -1510,20 +1539,23 @@ msgstr "<p>Portez ce vieux whisky<br/>au juge blond qui fume</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_UnpauseOnDoubleClick)
 #: src/configs/playerconfigwidget.ui:23
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Resume playback after line double click"
 msgid "Resume playback after line double click"
 msgstr "Reprendre la lecture après un double-clic sur une ligne"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_SeekJumpLength)
 #: src/configs/playerconfigwidget.ui:30
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Seconds to &jump on seek:"
 msgid "Seconds to &jump on seek:"
 msgstr "Secondes à &sauter lors d'une avancée ou d'un recul :"
 
 #. i18n: ectx: label, entry (VideoAutoPlay), group (VideoPlayer)
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_VideoAutoPlay)
 #: src/configs/playerconfigwidget.ui:50 src/scconfig.kcfg:196
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Start playing video when loaded"
 msgid "Start playing video when loaded"
 msgstr "Commencer la lecture vidéo au chargement"
 
@@ -1535,85 +1567,101 @@ msgstr "Afficher un éditeur de contrôle du temps"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_StepJumpLength)
 #: src/configs/playerconfigwidget.ui:64
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Fra&me step amount:"
 msgid "Fra&me step amount:"
 msgstr "Taille d'un pas de tra&me :"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_VolumeAmplification)
 #: src/configs/playerconfigwidget.ui:74
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Volume amplification:"
 msgid "Volume amplification:"
 msgstr "Amplification du volume :"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_grpSubtitles)
 #: src/configs/playerconfigwidget.ui:122
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitles"
 msgid "Subtitles"
 msgstr "Sous-titres"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_OutlineColor)
 #: src/configs/playerconfigwidget.ui:138
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Outline color:"
 msgid "Outline color:"
 msgstr "Couleur du contour :"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_FontColor)
 #: src/configs/playerconfigwidget.ui:151
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Te&xt color:"
 msgid "Te&xt color:"
 msgstr "Couleur du te&xte :"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_FontFamily)
 #: src/configs/playerconfigwidget.ui:164
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Font family:"
 msgid "Font family:"
 msgstr "Famille de polices :"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_OutlineWidth)
 #: src/configs/playerconfigwidget.ui:177
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Outline width:"
 msgid "Outline width:"
 msgstr "Épaisseur du contour :"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_FontSize)
 #: src/configs/playerconfigwidget.ui:187
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Font si&ze:"
 msgid "Font si&ze:"
 msgstr "&Taille de police :"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_grpPreview)
 #: src/configs/playerconfigwidget.ui:203
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitles Preview"
 msgid "Subtitles Preview"
 msgstr "Afficher un aperçu des sous-titres"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: src/configs/waveformconfigwidget.ui:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Waveform Display"
 msgid "Waveform Display"
 msgstr "Affichage de la forme d'onde"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_wfSmoothScroll)
 #: src/configs/waveformconfigwidget.ui:23
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Smooth Scrolling"
 msgid "Smooth Scrolling"
 msgstr "Défilement progressif"
 
 #. i18n: ectx: property (text), widget (QLabel, label_12)
 #: src/configs/waveformconfigwidget.ui:49
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Outer color:"
 msgid "Outer color:"
 msgstr "Couleur extérieure : "
 
 #. i18n: ectx: property (text), widget (QLabel, label_11)
 #: src/configs/waveformconfigwidget.ui:78
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Inner color:"
 msgid "Inner color:"
 msgstr "Couleur intérieure :"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_wfAutoscrollPadding)
 #: src/configs/waveformconfigwidget.ui:104
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Autoscroll page when play position reaches ScrollPadding distance "
+#| "(percentage) from page border"
 msgid ""
 "Autoscroll page when play position reaches ScrollPadding distance "
 "(percentage) from page border"
@@ -1623,61 +1671,71 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_wfAutoscrollPadding)
 #: src/configs/waveformconfigwidget.ui:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Auto Scroll Padding:"
 msgid "Auto Scroll Padding:"
 msgstr "Marge du défilement automatique :"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_grpGeneral)
 #: src/configs/waveformconfigwidget.ui:120
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitle Display"
 msgid "Subtitle Display"
 msgstr "Affichage des sous-titres"
 
 #. i18n: ectx: property (text), widget (QLabel, label_14)
 #: src/configs/waveformconfigwidget.ui:148
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitle border color:"
 msgid "Subtitle border color:"
 msgstr "Couleur de la bordure des sous-titres :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_16)
 #: src/configs/waveformconfigwidget.ui:158
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Selected background color:"
 msgid "Selected background color:"
 msgstr "Couleur d'arrière-plan sélectionnée :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_15)
 #: src/configs/waveformconfigwidget.ui:168
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitle border width:"
 msgid "Subtitle border width:"
 msgstr "Largeur de la bordure des sous-titres :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_13)
 #: src/configs/waveformconfigwidget.ui:178
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitle background color:"
 msgid "Subtitle background color:"
 msgstr "Couleur de l'arrière-plan des sous-titres :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_17)
 #: src/configs/waveformconfigwidget.ui:207
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Selected border color:"
 msgid "Selected border color:"
 msgstr "Couleur de bordure sélectionnée :"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: src/configs/waveformconfigwidget.ui:258
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Text Font and Colors"
 msgid "Text Font and Colors"
 msgstr "Police et couleurs du texte"
 
 #. i18n: ectx: property (text), widget (QLabel, label_21)
 #: src/configs/waveformconfigwidget.ui:264
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitle font family:"
 msgid "Subtitle font family:"
 msgstr "Famille de polices des sous-titres :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_22)
 #: src/configs/waveformconfigwidget.ui:277
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitle number font size:"
 msgid "Subtitle number font size:"
 msgstr "Taille de la police du numéro de sous-titre :"
 
@@ -1685,43 +1743,50 @@ msgstr "Taille de la police du numéro de sous-titre :"
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_wfSubTextFontSize)
 #: src/configs/waveformconfigwidget.ui:287
 #: src/configs/waveformconfigwidget.ui:333
-#, kde-format
+#, fuzzy, kde-format
+#| msgid " pt"
 msgid " pt"
 msgstr " pt"
 
 #. i18n: ectx: property (text), widget (QLabel, label_23)
 #: src/configs/waveformconfigwidget.ui:294
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitle Number Color"
 msgid "Subtitle Number Color"
 msgstr "Couleur du numéro de sous-titre"
 
 #. i18n: ectx: property (text), widget (QLabel, label_24)
 #: src/configs/waveformconfigwidget.ui:323
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitle text font size:"
 msgid "Subtitle text font size:"
 msgstr "Taille de la police du texte du sous-titre :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_25)
 #: src/configs/waveformconfigwidget.ui:340
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitle Text Color:"
 msgid "Subtitle Text Color:"
 msgstr "Couleur du texte du sous-titre :"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: src/configs/waveformconfigwidget.ui:372
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Line Indicators"
 msgid "Line Indicators"
 msgstr "Indicateurs de lignes"
 
 #. i18n: ectx: property (text), widget (QLabel, label_31)
 #: src/configs/waveformconfigwidget.ui:378
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Player position color:"
 msgid "Player position color:"
 msgstr "Couleur de la position du lecteur :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_32)
 #: src/configs/waveformconfigwidget.ui:388
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Mouse indicator color:"
 msgid "Mouse indicator color:"
 msgstr "Couleur de l'indicateur de la souris :"
 
@@ -2385,19 +2450,22 @@ msgstr "Détecté : "
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, EncodingDetectDialog)
 #: src/dialogs/encodingdetectdialog.ui:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Confirm detected subtitle encoding"
 msgid "Confirm detected subtitle encoding"
 msgstr "Confirmer l'encodage des sous-titres détectés"
 
 #. i18n: ectx: property (text), widget (QLabel, encodingLabel)
 #: src/dialogs/encodingdetectdialog.ui:30
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Encoding"
 msgid "Encoding"
 msgstr "Encodage"
 
 #. i18n: ectx: property (text), widget (QLabel, previewLabel)
 #: src/dialogs/encodingdetectdialog.ui:57
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Preview"
 msgid "Preview"
 msgstr "Aperçu"
 
@@ -2538,14 +2606,16 @@ msgstr "Décaler la nouvelle partie après la césure du sous-titrage"
 
 #. i18n: ectx: property (text), widget (QLabel, labClass)
 #: src/dialogs/subtitleclassdialog.ui:30
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Space separated list of CSS classes:"
 msgid "Space separated list of CSS classes:"
 msgstr "Liste séparée par des espaces pour les classes « CSS » :"
 
 #. i18n: CSS
 #. i18n: ectx: property (placeholderText), widget (QComboBox, classList)
 #: src/dialogs/subtitleclassdialog.ui:52
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Class"
 msgid "Class"
 msgstr "Classe"
 
@@ -2556,14 +2626,16 @@ msgstr "Couleur par défaut"
 
 #. i18n: ectx: property (text), widget (QLabel, labVoice)
 #: src/dialogs/subtitlevoicedialog.ui:30
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Person name or voice title:"
 msgid "Person name or voice title:"
 msgstr "Nom de personne ou titre de voix :"
 
 #. i18n: CSS
 #. i18n: ectx: property (placeholderText), widget (QComboBox, voiceList)
 #: src/dialogs/subtitlevoicedialog.ui:52
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Voice"
 msgid "Voice"
 msgstr "Voix"
 
@@ -2659,50 +2731,58 @@ msgstr ""
 #. i18n: ectx: property (windowTitle), widget (QDialog, VobSubInputProcessDialog)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:14
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "VobSub Import"
 msgid "VobSub Import"
 msgstr "Importation VobSub"
 
 #. i18n: ectx: property (text), widget (QLabel, labelStream)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:20
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Stream / Language"
 msgid "Stream / Language"
 msgstr "Flux / Langue"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPostProc)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:30
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Post Processing"
 msgid "Post Processing"
 msgstr "Post-traitement"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ppSpaceNumber)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:36
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Fix space between numbers"
 msgid "Fix space between numbers"
 msgstr "Corriger les espaces entre les nombres"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ppSpacePunct)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:46
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Fix space around punctuation (.,;:?!)"
 msgid "Fix space around punctuation (.,;:?!)"
 msgstr "Corriger les espaces autour de la ponctuation (., ; : ? !)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ppSpaceParen)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:56
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Fix space around quotes and parentheses (\"()[]{})"
 msgid "Fix space around quotes and parentheses (\"()[]{})"
 msgstr ""
 "Corriger les espaces autour des guillemets et des parenthèses (\"()[]{})"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ppAposQuote)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:66
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Fix double apostrophes/quotes"
 msgid "Fix double apostrophes/quotes"
 msgstr "Corriger les double apostrophes et guillemets"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ppCharsOCR)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:76
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Fix i <-> l, 0 <-> O mistakes"
 msgid "Fix i <-> l, 0 <-> O mistakes"
 msgstr "Corriger les erreurs i <=> l, 0 <=> O"
 
@@ -2710,13 +2790,15 @@ msgstr "Corriger les erreurs i <=> l, 0 <=> O"
 #: src/formats/vobsub/vobsubinputinitdialog.ui:112
 #: src/translate/deeplengine.ui:104 src/translate/googlecloudengine.ui:91
 #: src/translate/mintengine.ui:92
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Settings"
 msgid "Settings"
 msgstr "Configuration"
 
 #. i18n: ectx: property (text), widget (QLabel, labWhitespace)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:118
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Whitespace detection threshold (pixels)"
 msgid "Whitespace detection threshold (pixels)"
 msgstr "Seuil de détection des espaces blancs (Pixels)"
 
@@ -2727,73 +2809,85 @@ msgstr "Erreur VobSub"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpText)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Enter character(s)"
 msgid "Enter character(s)"
 msgstr "Saisir le(s) caractère(s)"
 
 #. i18n: ectx: property (text), widget (QLabel, symbolLabel)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:35
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "S&ymbols:"
 msgid "S&ymbols:"
 msgstr "S&ymboles :"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, symbolCount)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:45
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Up/Down: change value"
 msgid "Up/Down: change value"
 msgstr "Haut / Bas : modifier la valeur"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnOk)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:143
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "OK"
 msgid "OK"
 msgstr "Ok"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, btnPrevImage)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:198
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Ctrl+Shift+Left"
 msgid "Ctrl+Shift+Left"
 msgstr "Ctrl + Maj + Flèche gauche"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnPrevImage)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:201
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Prev Image"
 msgid "Prev Image"
 msgstr "Image précédente"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, btnPrevSymbol)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:214
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Ctrl+Left"
 msgid "Ctrl+Left"
 msgstr "Ctrl + Flèche gauche"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnPrevSymbol)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:217
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Prev Symbol"
 msgid "Prev Symbol"
 msgstr "Symbole précédent"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, btnNextSymbol)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:230
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Ctrl+Right"
 msgid "Ctrl+Right"
 msgstr "Ctrl + Flèche droite"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnNextSymbol)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:233
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Next Symbol"
 msgid "Next Symbol"
 msgstr "Symbole suivant"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, btnNextImage)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:243
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Ctrl+Shift+Right"
 msgid "Ctrl+Shift+Right"
 msgstr "Ctrl + Maj + Flèche droite"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnNextImage)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:246
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Next Image"
 msgid "Next Image"
 msgstr "Image suivante"
 
@@ -2806,7 +2900,8 @@ msgstr "Abandonner"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPreview)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:294
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitle Image"
 msgid "Subtitle Image"
 msgstr "Image sous-titre"
 
@@ -2920,25 +3015,29 @@ msgstr "Pied de page"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, SubtitlePositionWidget)
 #: src/gui/subtitlemeta/subtitlepositionwidget.ui:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Form"
 msgid "Form"
 msgstr "Formulaire"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpHAlign)
 #: src/gui/subtitlemeta/subtitlepositionwidget.ui:20
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Horizontal Alignment"
 msgid "Horizontal Alignment"
 msgstr "Alignement horizontal"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpVAlign)
 #: src/gui/subtitlemeta/subtitlepositionwidget.ui:103
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Vertical Alignment"
 msgid "Vertical Alignment"
 msgstr "Alignement vertical"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPosition)
 #: src/gui/subtitlemeta/subtitlepositionwidget.ui:164
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Position/Size"
 msgid "Position/Size"
 msgstr "Position / Taille"
 
@@ -2950,7 +3049,8 @@ msgstr "Position / Taille"
 #: src/gui/subtitlemeta/subtitlepositionwidget.ui:180
 #: src/gui/subtitlemeta/subtitlepositionwidget.ui:190
 #: src/gui/subtitlemeta/subtitlepositionwidget.ui:200
-#, no-c-format, kde-format
+#, fuzzy, no-c-format, kde-format
+#| msgid "%"
 msgid "%"
 msgstr "%"
 
@@ -3205,181 +3305,213 @@ msgstr "Styles et commentaires"
 
 #. i18n: ectx: label, entry (DefaultSubtitlesEncoding), group (General)
 #: src/scconfig.kcfg:10
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Default Subtitles Encoding"
 msgid "Default Subtitles Encoding"
 msgstr "Encodage des sous-titres par défaut"
 
 #. i18n: ectx: label, entry (TextLineBreak), group (General)
 #: src/scconfig.kcfg:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Line Break Character"
 msgid "Line Break Character"
 msgstr "Caractère de saut de ligne"
 
 #. i18n: ectx: label, entry (SeekOffsetOnDoubleClick), group (General)
 #: src/scconfig.kcfg:18
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Seek Offset On Double Click"
 msgid "Seek Offset On Double Click"
 msgstr "Aller au décalage lors d'un double-clic"
 
 #. i18n: ectx: label, entry (JumpLineOffset), group (General)
 #: src/scconfig.kcfg:22
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Jump to prev/next line offset"
 msgid "Jump to prev/next line offset"
 msgstr "Aller au décalage de ligne suivant / précédent"
 
 #. i18n: ectx: label, entry (UnpauseOnDoubleClick), group (General)
 #: src/scconfig.kcfg:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Unpause On Double Click"
 msgid "Unpause On Double Click"
 msgstr "Reprendre la lecture lors d'un double-clic"
 
 #. i18n: ectx: label, entry (AutomaticVideoLoad), group (General)
 #: src/scconfig.kcfg:30
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Automatic Video Load"
 msgid "Automatic Video Load"
 msgstr "Chargement automatique de la vidéo"
 
 #. i18n: ectx: label, entry (LinesQuickShiftAmount), group (General)
 #: src/scconfig.kcfg:35
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Lines Quick Shift Amount"
 msgid "Lines Quick Shift Amount"
 msgstr "Taille de décalage rapide des lignes"
 
 #. i18n: ectx: label, entry (GrabbedPositionCompensation), group (General)
 #: src/scconfig.kcfg:39
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Grabbed Position Compensation"
 msgid "Grabbed Position Compensation"
 msgstr "Compensation en cas de position prise"
 
 #. i18n: ectx: label, entry (LineDuration), group (General)
 #: src/scconfig.kcfg:44
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Default subtitle line duration"
 msgid "Default subtitle line duration"
 msgstr "Durée par défaut d'une ligne de sous-titres"
 
 #. i18n: ectx: label, entry (LinePause), group (General)
 #: src/scconfig.kcfg:48
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Default duration between subtitle lines"
 msgid "Default duration between subtitle lines"
 msgstr "Durée par défaut entre deux lignes de sous-titres"
 
 #. i18n: ectx: label, entry (MaxCharacters), group (Error Check)
 #: src/scconfig.kcfg:55
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Maximum number of characters"
 msgid "Maximum number of characters"
 msgstr "Nombre maximum de caractères"
 
 #. i18n: ectx: label, entry (MaxLines), group (Error Check)
 #: src/scconfig.kcfg:59
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Maximum number of lines"
 msgid "Maximum number of lines"
 msgstr "Nombre maximum de lignes"
 
 #. i18n: ectx: label, entry (MaxCharactersPerLine), group (Error Check)
 #: src/scconfig.kcfg:63
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Maximum number of characters per line"
 msgid "Maximum number of characters per line"
 msgstr "Nombre maximum de caractères par ligne"
 
 #. i18n: ectx: label, entry (MinDuration), group (Error Check)
 #: src/scconfig.kcfg:68
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Minimum duration"
 msgid "Minimum duration"
 msgstr "Durée minimale"
 
 #. i18n: ectx: label, entry (MaxDuration), group (Error Check)
 #: src/scconfig.kcfg:72
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Maximum duration"
 msgid "Maximum duration"
 msgstr "Durée maximale"
 
 #. i18n: ectx: label, entry (MinDurationPerCharacter), group (Error Check)
 #: src/scconfig.kcfg:77
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Minimum duration per character"
 msgid "Minimum duration per character"
 msgstr "Durée d'affichage minimale par caractère"
 
 #. i18n: ectx: label, entry (IdealDurationPerCharacter), group (Error Check)
 #: src/scconfig.kcfg:81
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Ideal duration per character"
 msgid "Ideal duration per character"
 msgstr "Durée idéale par caractère"
 
 #. i18n: ectx: label, entry (MaxDurationPerCharacter), group (Error Check)
 #: src/scconfig.kcfg:85
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Maximum duration per character"
 msgid "Maximum duration per character"
 msgstr "Durée d'affichage maximale par caractère"
 
 #. i18n: ectx: label, entry (DefaultLanguage), group (Spelling)
 #: src/scconfig.kcfg:97
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Default Language"
 msgid "Default Language"
 msgstr "Langue par défaut"
 
 #. i18n: ectx: label, entry (autodetectLanguage), group (Spelling)
 #: src/scconfig.kcfg:101
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Auto detect language"
 msgid "Auto detect language"
 msgstr "Détecter automatiquement la langue"
 
 #. i18n: ectx: label, entry (DefaultClient), group (Spelling)
 #: src/scconfig.kcfg:105
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Default client"
 msgid "Default client"
 msgstr "Client par défaut"
 
 #. i18n: ectx: label, entry (backgroundCheckerEnabled), group (Spelling)
 #: src/scconfig.kcfg:109
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Background checker enabled"
 msgid "Background checker enabled"
 msgstr "Vérificateur d'arrière-plans activé"
 
 #. i18n: ectx: label, entry (checkerEnabledByDefault), group (Spelling)
 #: src/scconfig.kcfg:113
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Checker enabled by default"
 msgid "Checker enabled by default"
 msgstr "Vérificateur activé par défaut"
 
 #. i18n: ectx: label, entry (skipUppercase), group (Spelling)
 #: src/scconfig.kcfg:117
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Skip uppercase"
 msgid "Skip uppercase"
 msgstr "Ignorer les majuscules"
 
 #. i18n: ectx: label, entry (skipRunTogether), group (Spelling)
 #: src/scconfig.kcfg:121
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Skip Run Together"
 msgid "Skip Run Together"
 msgstr "Ignorer les mots collés"
 
 #. i18n: ectx: label, entry (wfInnerColor), group (Waveform Widget)
 #: src/scconfig.kcfg:128
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Waveform Inner Color"
 msgid "Waveform Inner Color"
 msgstr "Couleur interne de la forme d'onde"
 
 #. i18n: ectx: label, entry (wfOuterColor), group (Waveform Widget)
 #: src/scconfig.kcfg:132
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Waveform Outer Color"
 msgid "Waveform Outer Color"
 msgstr "Couleur externe de la forme d'onde"
 
 #. i18n: ectx: label, entry (wfSmoothScroll), group (Waveform Widget)
 #: src/scconfig.kcfg:136
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Waveform Smooth Scrolling"
 msgid "Waveform Smooth Scrolling"
 msgstr "Défilement progressif de la forme d'onde"
 
 #. i18n: ectx: label, entry (wfAutoscrollPadding), group (Waveform Widget)
 #: src/scconfig.kcfg:140
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Autoscroll Padding"
 msgid "Autoscroll Padding"
 msgstr "Marge de défilement automatique"
 
 #. i18n: ectx: whatsthis, entry (wfAutoscrollPadding), group (Waveform Widget)
 #: src/scconfig.kcfg:142
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Autoscroll page when play position reaches ScrollPadding distance "
+#| "(percentage) from page border."
 msgid ""
 "Autoscroll page when play position reaches ScrollPadding distance "
 "(percentage) from page border."
@@ -3389,135 +3521,157 @@ msgstr ""
 
 #. i18n: ectx: label, entry (wfSubBackground), group (Waveform Widget)
 #: src/scconfig.kcfg:145
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Waveform Subtitle Background Color"
 msgid "Waveform Subtitle Background Color"
 msgstr "Couleur de l'arrière-plan des sous-titres sur la forme d'onde"
 
 #. i18n: ectx: label, entry (wfSubBorder), group (Waveform Widget)
 #: src/scconfig.kcfg:149
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Waveform Subtitle Border Color"
 msgid "Waveform Subtitle Border Color"
 msgstr "Couleur de la bordure des sous-titres sur la forme d'onde"
 
 #. i18n: ectx: label, entry (wfSubBorderWidth), group (Waveform Widget)
 #: src/scconfig.kcfg:153
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Waveform Subtitle Border Width"
 msgid "Waveform Subtitle Border Width"
 msgstr "Largeur de la bordure des sous-titres sur la forme d'onde"
 
 #. i18n: ectx: label, entry (wfSelBackground), group (Waveform Widget)
 #: src/scconfig.kcfg:157
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Waveform Selected Subtitle Background Color"
 msgid "Waveform Selected Subtitle Background Color"
 msgstr ""
 "Couleur de l'arrière-plan des sous-titres sélectionnés sur la forme d'onde"
 
 #. i18n: ectx: label, entry (wfSelBorder), group (Waveform Widget)
 #: src/scconfig.kcfg:161
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Waveform Selected Subtitle Border Color"
 msgid "Waveform Selected Subtitle Border Color"
 msgstr "Couleur de la bordure des sous-titres sélectionnés sur la forme d'onde"
 
 #. i18n: ectx: label, entry (wfFontFamily), group (Waveform Widget)
 #. i18n: ectx: label, entry (FontFamily), group (VideoPlayer)
 #: src/scconfig.kcfg:165 src/scconfig.kcfg:217
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Font Family"
 msgid "Font Family"
 msgstr "Famille de polices"
 
 #. i18n: ectx: label, entry (wfSubNumberFontSize), group (Waveform Widget)
 #: src/scconfig.kcfg:169
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitle Number Font Size"
 msgid "Subtitle Number Font Size"
 msgstr "Taille de la police du numéro de sous-titre"
 
 #. i18n: ectx: label, entry (wfSubNumberColor), group (Waveform Widget)
 #: src/scconfig.kcfg:173
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitle Number Font Color"
 msgid "Subtitle Number Font Color"
 msgstr "Taille de la police du numéro de sous-titre"
 
 #. i18n: ectx: label, entry (wfSubTextFontSize), group (Waveform Widget)
 #: src/scconfig.kcfg:177
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitle Text Font Size"
 msgid "Subtitle Text Font Size"
 msgstr "Taille de la police du texte du sous-titre"
 
 #. i18n: ectx: label, entry (wfSubTextColor), group (Waveform Widget)
 #: src/scconfig.kcfg:181
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Subtitle Text Font Color"
 msgid "Subtitle Text Font Color"
 msgstr "Couleur de la police du texte du sous-titre"
 
 #. i18n: ectx: label, entry (wfMouseLocation), group (Waveform Widget)
 #: src/scconfig.kcfg:185
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Mouse Location Line Color"
 msgid "Mouse Location Line Color"
 msgstr "Couleur de la ligne de l'emplacement de la souris"
 
 #. i18n: ectx: label, entry (wfPlayLocation), group (Waveform Widget)
 #: src/scconfig.kcfg:189
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Play Location Line Color"
 msgid "Play Location Line Color"
 msgstr "Couleur de la ligne de l'emplacement de la lecture"
 
 #. i18n: ectx: label, entry (SeekJumpLength), group (VideoPlayer)
 #: src/scconfig.kcfg:200
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Jump length on seek"
 msgid "Jump length on seek"
 msgstr "Longueur du saut lors de l'avancée ou de recul"
 
 #. i18n: ectx: label, entry (StepJumpLength), group (VideoPlayer)
 #: src/scconfig.kcfg:204
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Amount of frames to skip when stepping"
 msgid "Amount of frames to skip when stepping"
 msgstr "Quantité de trames à ignorer pendant le pas à pas"
 
 #. i18n: ectx: label, entry (ShowPositionTimeEdit), group (VideoPlayer)
 #: src/scconfig.kcfg:208
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Show editable time position"
 msgid "Show editable time position"
 msgstr "Afficher un champ de modification de la durée"
 
 #. i18n: ectx: label, entry (VolumeAmplification), group (VideoPlayer)
 #: src/scconfig.kcfg:212
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Volume Amplification"
 msgid "Volume Amplification"
 msgstr "Amplification du volume"
 
 #. i18n: ectx: label, entry (FontSize), group (VideoPlayer)
 #: src/scconfig.kcfg:221
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Font Size"
 msgid "Font Size"
 msgstr "Taille de la police"
 
 #. i18n: ectx: label, entry (FontColor), group (VideoPlayer)
 #: src/scconfig.kcfg:225
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Font Color"
 msgid "Font Color"
 msgstr "Couleur de la police"
 
 #. i18n: ectx: label, entry (OutlineColor), group (VideoPlayer)
 #: src/scconfig.kcfg:229
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Outline Color"
 msgid "Outline Color"
 msgstr "Couleur du contour"
 
 #. i18n: ectx: label, entry (OutlineWidth), group (VideoPlayer)
 #: src/scconfig.kcfg:233
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Outline Width"
 msgid "Outline Width"
 msgstr "Épaisseur du contour"
 
 #. i18n: ectx: label, entry (translateEngine), group (Translation)
 #: src/scconfig.kcfg:240
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Last used translate engine"
 msgid "Last used translate engine"
 msgstr "Dernier moteur de traduction utilisé"
 
 #. i18n: ectx: label, entry (gctServiceJSON), group (GoogleCloudTranslate)
 #: src/scconfig.kcfg:247
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Service Account JSON containing private key"
 msgid "Service Account JSON containing private key"
 msgstr "Compte de service « JSON » contenant la clé privée"
 
@@ -3525,7 +3679,8 @@ msgstr "Compte de service « JSON » contenant la clé privée"
 #. i18n: ectx: label, entry (dltLangSource), group (DeepLTranslate)
 #. i18n: ectx: label, entry (mintLangSource), group (MinTTranslate)
 #: src/scconfig.kcfg:250 src/scconfig.kcfg:274 src/scconfig.kcfg:287
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "source language - cached"
 msgid "source language - cached"
 msgstr "Langue source - En cache"
 
@@ -3533,43 +3688,50 @@ msgstr "Langue source - En cache"
 #. i18n: ectx: label, entry (dltLangTrans), group (DeepLTranslate)
 #. i18n: ectx: label, entry (mintLangTrans), group (MinTTranslate)
 #: src/scconfig.kcfg:253 src/scconfig.kcfg:277 src/scconfig.kcfg:290
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "translation language - cached"
 msgid "translation language - cached"
 msgstr "Langue de traduction - En cache"
 
 #. i18n: ectx: label, entry (gctAccessToken), group (GoogleCloudTranslate)
 #: src/scconfig.kcfg:256
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "access token - cached"
 msgid "access token - cached"
 msgstr "Jeton d'accès - en cache"
 
 #. i18n: ectx: label, entry (gctTokenExpires), group (GoogleCloudTranslate)
 #: src/scconfig.kcfg:259
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "access token expiry - cached"
 msgid "access token expiry - cached"
 msgstr "Expiration du jeton d'accès - En cache"
 
 #. i18n: ectx: label, entry (gctTokenType), group (GoogleCloudTranslate)
 #: src/scconfig.kcfg:262
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "access token type - cached"
 msgid "access token type - cached"
 msgstr "Type de jeton d'accès - En cache"
 
 #. i18n: ectx: label, entry (dltAuthKey), group (DeepLTranslate)
 #: src/scconfig.kcfg:268
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "DeepL API authentication key"
 msgid "DeepL API authentication key"
 msgstr "Clé d'authentification pour l'API DeepL"
 
 #. i18n: ectx: label, entry (dltApiDomain), group (DeepLTranslate)
 #: src/scconfig.kcfg:271
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "DeepL API domain name"
 msgid "DeepL API domain name"
 msgstr "Nom de domaine pour l'API DeepL"
 
 #. i18n: ectx: label, entry (mintURLPrefix), group (MinTTranslate)
 #: src/scconfig.kcfg:283
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "MinT API URL prefix"
 msgid "MinT API URL prefix"
 msgstr "Préfixe de l'URL d'API « MinT »"
 
@@ -3735,67 +3897,78 @@ msgstr "Outils"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, ScriptsManager)
 #: src/scripting/scriptsmanager.ui:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Scripts Manager"
 msgid "Scripts Manager"
 msgstr "Manager de scripts"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, btnCreate)
 #: src/scripting/scriptsmanager.ui:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Creates a new script file."
 msgid "Creates a new script file."
 msgstr "Créer un nouveau fichier script."
 
 #. i18n: ectx: property (text), widget (QPushButton, btnCreate)
 #: src/scripting/scriptsmanager.ui:32
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Create..."
 msgid "Create..."
 msgstr "Créer..."
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, btnAdd)
 #: src/scripting/scriptsmanager.ui:42
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Copies an existing script from a specified location."
 msgid "Copies an existing script from a specified location."
 msgstr "Copie un script existant depuis la source spécifiée."
 
 #. i18n: ectx: property (text), widget (QPushButton, btnAdd)
 #: src/scripting/scriptsmanager.ui:45
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Add..."
 msgid "Add..."
 msgstr "Ajouter..."
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, btnRemove)
 #: src/scripting/scriptsmanager.ui:55
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Sends the selected script to the trash."
 msgid "Sends the selected script to the trash."
 msgstr "Envoie le script sélectionné à la corbeille."
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, btnEdit)
 #: src/scripting/scriptsmanager.ui:68
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Opens the selected script with an external editor."
 msgid "Opens the selected script with an external editor."
 msgstr "Ouvre le script sélectionné avec un éditeur externe."
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, btnRun)
 #: src/scripting/scriptsmanager.ui:97
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Executes the selected script."
 msgid "Executes the selected script."
 msgstr "Exécute le script sélectionné."
 
 #. i18n: ectx: property (text), widget (QPushButton, btnRun)
 #: src/scripting/scriptsmanager.ui:100
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Run"
 msgid "Run"
 msgstr "Exécuter"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, btnRefresh)
 #: src/scripting/scriptsmanager.ui:126
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Reloads the installed scripts list."
 msgid "Reloads the installed scripts list."
 msgstr "Actualise la liste des scripts installés"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnRefresh)
 #: src/scripting/scriptsmanager.ui:129
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Refresh"
 msgid "Refresh"
 msgstr "Actualiser"
 
@@ -3803,7 +3976,8 @@ msgstr "Actualiser"
 #. i18n: ectx: property (toolTip), widget (QLabel, label_acousticModelPath)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfig.kcfg:11
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:65
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Directory containing acoustic model files"
 msgid "Directory containing acoustic model files"
 msgstr "Dossier contenant les fichiers de modèle acoustique"
 
@@ -3811,7 +3985,8 @@ msgstr "Dossier contenant les fichiers de modèle acoustique"
 #. i18n: ectx: property (toolTip), widget (QLabel, label_trigramModelFile)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfig.kcfg:15
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:39
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Word trigram language model input file"
 msgid "Word trigram language model input file"
 msgstr "Fichier d'entrée de modèle linguistique de trigrammes de mots"
 
@@ -3819,7 +3994,8 @@ msgstr "Fichier d'entrée de modèle linguistique de trigrammes de mots"
 #. i18n: ectx: property (toolTip), widget (QLabel, label_lexiconFile)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfig.kcfg:19
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Main pronunciation dictionary (lexicon) input file"
 msgid "Main pronunciation dictionary (lexicon) input file"
 msgstr "Fichier d'entrée du dictionnaire de prononciation principal (lexique)"
 
@@ -3827,7 +4003,8 @@ msgstr "Fichier d'entrée du dictionnaire de prononciation principal (lexique)"
 #. i18n: ectx: property (toolTip), widget (QLabel, label_vadPostSpeech)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfig.kcfg:24
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:152
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Num of silence frames to keep after speech to silence transition"
 msgid "Num of silence frames to keep after speech to silence transition"
 msgstr ""
 "Nombre de trames silencieuses à conserver après la transition parole vers "
@@ -3837,7 +4014,8 @@ msgstr ""
 #. i18n: ectx: property (toolTip), widget (QLabel, label_vadPreSpeech)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfig.kcfg:28
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:139
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Num of speech frames to keep before silence to speech transition"
 msgid "Num of speech frames to keep before silence to speech transition"
 msgstr ""
 "Nombre de trames de parole à conserver avant la transition silence vers "
@@ -3847,7 +4025,8 @@ msgstr ""
 #. i18n: ectx: property (toolTip), widget (QLabel, label_vadStartSpeech)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfig.kcfg:32
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:165
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Num of speech frames to trigger VAD from silence to speech"
 msgid "Num of speech frames to trigger VAD from silence to speech"
 msgstr ""
 "Nombre de trames de parole pour déclencher le VAD du silence vers la parole"
@@ -3858,7 +4037,10 @@ msgstr ""
 #: src/speechplugins/pocketsphinx/pocketsphinxconfig.kcfg:36
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:106
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:126
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Threshold for decision between noise and silence frames. Log-ratio "
+#| "between signal level and noise level"
 msgid ""
 "Threshold for decision between noise and silence frames. Log-ratio between "
 "signal level and noise level"
@@ -3880,31 +4062,40 @@ msgstr "Modèles de trigramme"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpModel)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:20
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Speech Recognition Model"
 msgid "Speech Recognition Model"
 msgstr "Modèle de reconnaissance vocale"
 
 #. i18n: ectx: property (text), widget (QLabel, label_lexiconFile)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pronunciation Dictionary (Lexicon)"
 msgid "Pronunciation Dictionary (Lexicon)"
 msgstr "Dictionnaire de prononciation (lexique)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_trigramModelFile)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:42
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Trigram Model"
 msgid "Trigram Model"
 msgstr "Modèle de trigramme"
 
 #. i18n: ectx: property (text), widget (QLabel, label_acousticModelPath)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:68
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Acoustic Model"
 msgid "Acoustic Model"
 msgstr "Modèle acoustique"
 
 #. i18n: ectx: property (text), widget (QLabel, label_modelInfoText)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:78
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<html><head/><body><p align=\"center\">Acoustic and Language Models can "
+#| "be downloaded from <a href=\"https://cmusphinx.github.io/wiki/download/"
+#| "\"><span style=\" text-decoration: underline; color:#007af4;\">CMU "
+#| "Sphinx</span></a></p></body></html>"
 msgid ""
 "<html><head/><body><p align=\"center\">Acoustic and Language Models can be "
 "downloaded from <a href=\"https://cmusphinx.github.io/wiki/download/\"><span "
@@ -3918,31 +4109,36 @@ msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpVAD)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:100
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Voice Activity Detection"
 msgid "Voice Activity Detection"
 msgstr "Détection de l'activité vocale"
 
 #. i18n: ectx: property (text), widget (QLabel, label_vadTreshold)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:129
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Noise Threshold"
 msgid "Noise Threshold"
 msgstr "Seuil de bruit"
 
 #. i18n: ectx: property (text), widget (QLabel, label_vadPreSpeech)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:142
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Pre Speech Frames"
 msgid "Pre Speech Frames"
 msgstr "Trames avant parole"
 
 #. i18n: ectx: property (text), widget (QLabel, label_vadPostSpeech)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:155
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Post Speech Frames"
 msgid "Post Speech Frames"
 msgstr "Trames post-parole"
 
 #. i18n: ectx: property (text), widget (QLabel, label_vadStartSpeech)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:168
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Start Speech Frames"
 msgid "Start Speech Frames"
 msgstr "Démarrer les trames de parole"
 
@@ -3977,67 +4173,78 @@ msgstr ""
 
 #. i18n: ectx: Menu (file)
 #: src/subtitlecomposerui.rc:5
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&File"
 msgid "&File"
 msgstr "&Fichier"
 
 #. i18n: ectx: Menu (translation)
 #: src/subtitlecomposerui.rc:20
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Translation"
 msgid "Translation"
 msgstr "Traduction"
 
 #. i18n: ectx: Menu (edit)
 #: src/subtitlecomposerui.rc:33
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Edit"
 msgid "&Edit"
 msgstr "&Édition"
 
 #. i18n: ectx: Menu (texts)
 #: src/subtitlecomposerui.rc:56
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Texts"
 msgid "&Texts"
 msgstr "&Textes"
 
 #. i18n: ectx: Menu (styles)
 #: src/subtitlecomposerui.rc:67
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "St&yles"
 msgid "St&yles"
 msgstr "St&yles"
 
 #. i18n: ectx: Menu (times)
 #: src/subtitlecomposerui.rc:77
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "T&imes"
 msgid "T&imes"
 msgstr "Te&mps"
 
 #. i18n: ectx: Menu (errors)
 #: src/subtitlecomposerui.rc:98
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "E&rrors"
 msgid "E&rrors"
 msgstr "E&rreurs"
 
 #. i18n: ectx: Menu (video)
 #: src/subtitlecomposerui.rc:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "&Video"
 msgid "&Video"
 msgstr "&Vidéo"
 
 #. i18n: ectx: Menu (tools)
 #: src/subtitlecomposerui.rc:142
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "T&ools"
 msgid "T&ools"
 msgstr "&Outils"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: src/subtitlecomposerui.rc:147
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Main Toolbar"
 msgid "Main Toolbar"
 msgstr "Barre principale d'outils"
 
 #. i18n: ectx: ToolBar (editToolBar)
 #: src/subtitlecomposerui.rc:158
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Edit Toolbar"
 msgid "Edit Toolbar"
 msgstr "Barre d'édition"
 
@@ -4095,31 +4302,38 @@ msgstr "Traduction des lignes..."
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpAuth)
 #: src/translate/deeplengine.ui:17 src/translate/googlecloudengine.ui:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Authentication"
 msgid "Authentication"
 msgstr "Authentification"
 
 #. i18n: ectx: property (text), widget (QLabel, labAuthKey)
 #: src/translate/deeplengine.ui:23
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Authentication Key:"
 msgid "Authentication Key:"
 msgstr "Clé d'authentification :"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnConnect)
 #: src/translate/deeplengine.ui:33
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Connect"
 msgid "Connect"
 msgstr "Se connecter"
 
 #. i18n: ectx: property (text), widget (QLabel, labApiDomain)
 #: src/translate/deeplengine.ui:66
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "API Domain:"
 msgid "API Domain:"
 msgstr "Domaine d'API :"
 
 #. i18n: ectx: property (text), widget (QLabel, labHelp)
 #: src/translate/deeplengine.ui:82
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "You need to <a href=\"https://www.deepl.com/pro-api\">create an account</"
+#| "a> on DeepL website and paste your API authentication key below."
 msgid ""
 "You need to <a href=\"https://www.deepl.com/pro-api\">create an account</a> "
 "on DeepL website and paste your API authentication key below."
@@ -4131,14 +4345,16 @@ msgstr ""
 #. i18n: ectx: property (text), widget (QLabel, labSource)
 #: src/translate/deeplengine.ui:110 src/translate/googlecloudengine.ui:97
 #: src/translate/mintengine.ui:98
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Source language:"
 msgid "Source language:"
 msgstr "Langue source :"
 
 #. i18n: ectx: property (text), widget (QLabel, labTranslation)
 #: src/translate/deeplengine.ui:120 src/translate/googlecloudengine.ui:107
 #: src/translate/mintengine.ui:108
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Translate to:"
 msgid "Translate to:"
 msgstr "Traduire vers :"
 
@@ -4170,19 +4386,29 @@ msgstr "Erreur durant l'analyse « JSON» à partir du fichier « %1 »"
 
 #. i18n: ectx: property (text), widget (QLabel, labelServiceJSON)
 #: src/translate/googlecloudengine.ui:23
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Service Account's Private Key JSON:"
 msgid "Service Account's Private Key JSON:"
 msgstr "Clé privée « JSON » du compte de service :"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnLogin)
 #: src/translate/googlecloudengine.ui:36
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Login"
 msgid "Login"
 msgstr "Connexion"
 
 #. i18n: ectx: property (text), widget (QLabel, labHelp)
 #: src/translate/googlecloudengine.ui:62
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<p>You need to <a href=\"https://developers.google.com/identity/protocols/"
+#| "oauth2/service-account#creatinganaccount\">create a Service Account</a> "
+#| "in Google Cloud Console and provide public/private key JSON file below.</"
+#| "p><p>The Service Account needs to be assigned <span style=\" text-"
+#| "decoration: underline;\">Cloud Translation API User</span> role on IAM "
+#| "page or must be granted access to the Google's Cloud Translation APIs in "
+#| "a different manner.</p>"
 msgid ""
 "<p>You need to <a href=\"https://developers.google.com/identity/protocols/"
 "oauth2/service-account#creatinganaccount\">create a Service Account</a> in "
@@ -4207,25 +4433,33 @@ msgstr "Erreur du moteur « MinT »"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpAuth)
 #: src/translate/mintengine.ui:17
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "API Server"
 msgid "API Server"
 msgstr "Serveur API"
 
 #. i18n: ectx: property (text), widget (QLabel, labApiURLPrefix)
 #: src/translate/mintengine.ui:40
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Service URL:"
 msgid "Service URL:"
 msgstr "URL du service :"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnUpdate)
 #: src/translate/mintengine.ui:50
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Update"
 msgid "Update"
 msgstr "Mettre à jour"
 
 #. i18n: ectx: property (text), widget (QLabel, labHelp)
 #: src/translate/mintengine.ui:76
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "You need to provide an URL to a MinT machine translation system API. You "
+#| "can <a href=\"https://gerrit.wikimedia.org/g/mediawiki/services/"
+#| "machinetranslation\">setup your own service</a> or use some <a href="
+#| "\"https://translate.wmcloud.org/\">public API</a>."
 msgid ""
 "You need to provide an URL to a MinT machine translation system API. You can "
 "<a href=\"https://gerrit.wikimedia.org/g/mediawiki/services/"
