@@ -1285,8 +1285,7 @@ msgstr "Texty"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_MaxLines)
 #: src/configs/errorsconfigwidget.ui:23
-#, fuzzy, kde-format
-#| msgid " lines"
+#, kde-format
 msgid " lines"
 msgstr " řádky"
 
@@ -1300,29 +1299,25 @@ msgstr " znaků"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/configs/errorsconfigwidget.ui:56
-#, fuzzy, kde-format
-#| msgid "Maximum number of characters:"
+#, kde-format
 msgid "Maximum number of characters:"
 msgstr "Maximální počet znaků:"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_MaxCharactersPerLine)
 #: src/configs/errorsconfigwidget.ui:63
-#, fuzzy, kde-format
-#| msgid "Maximum number of characters per line:"
+#, kde-format
 msgid "Maximum number of characters per line:"
 msgstr "Maximální počet znaků na řádek:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/configs/errorsconfigwidget.ui:70
-#, fuzzy, kde-format
-#| msgid "Maximum number of lines:"
+#, kde-format
 msgid "Maximum number of lines:"
 msgstr "Maximální počet řádků:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_grpQuickActions)
 #: src/configs/errorsconfigwidget.ui:80
-#, fuzzy, kde-format
-#| msgid "Absolute Durations"
+#, kde-format
 msgid "Absolute Durations"
 msgstr "Absolutní doby"
 
@@ -1341,31 +1336,27 @@ msgstr "Absolutní doby"
 #: src/configs/generalconfigwidget.ui:154
 #: src/configs/generalconfigwidget.ui:173
 #: src/configs/generalconfigwidget.ui:183
-#, fuzzy, kde-format
-#| msgid " msec"
+#, kde-format
 msgid " msec"
 msgstr " msec"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #. i18n: ectx: property (text), widget (QLabel, lab_MaxDurationPerCharacter)
 #: src/configs/errorsconfigwidget.ui:109 src/configs/errorsconfigwidget.ui:191
-#, fuzzy, kde-format
-#| msgid "Maximum duration:"
+#, kde-format
 msgid "Maximum duration:"
 msgstr "Maximální doba:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #. i18n: ectx: property (text), widget (QLabel, lab_MinDurationPerCharacter)
 #: src/configs/errorsconfigwidget.ui:116 src/configs/errorsconfigwidget.ui:171
-#, fuzzy, kde-format
-#| msgid "Minimum duration:"
+#, kde-format
 msgid "Minimum duration:"
 msgstr "Minimální doba:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: src/configs/errorsconfigwidget.ui:126
-#, fuzzy, kde-format
-#| msgid "Relative Durations"
+#, kde-format
 msgid "Relative Durations"
 msgstr "Relativní doby"
 
@@ -1374,8 +1365,7 @@ msgstr "Relativní doby"
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_IdealDurationPerCharacter)
 #: src/configs/errorsconfigwidget.ui:132 src/configs/errorsconfigwidget.ui:158
 #: src/configs/errorsconfigwidget.ui:205
-#, fuzzy, kde-format
-#| msgid " ms/char"
+#, kde-format
 msgid " ms/char"
 msgstr " ms/znak"
 
@@ -1384,136 +1374,117 @@ msgstr " ms/znak"
 #. i18n: ectx: property (suffix), widget (QSpinBox, alt_IdealDurationPerCharacter)
 #: src/configs/errorsconfigwidget.ui:145 src/configs/errorsconfigwidget.ui:178
 #: src/configs/errorsconfigwidget.ui:218
-#, fuzzy, kde-format
-#| msgid " ch/sec"
+#, kde-format
 msgid " ch/sec"
 msgstr " znak/s"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_IdealDurationPerCharacter)
 #: src/configs/errorsconfigwidget.ui:198
-#, fuzzy, kde-format
-#| msgid "Ideal duration:"
+#, kde-format
 msgid "Ideal duration:"
 msgstr "Ideální doba:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: src/configs/errorsconfigwidget.ui:234
-#, fuzzy, kde-format
-#| msgid "Behavior"
+#, kde-format
 msgid "Behavior"
 msgstr "Chování"
 
 #. i18n: ectx: label, entry (AutoClearFixed), group (Error Check)
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutoClearFixed)
 #: src/configs/errorsconfigwidget.ui:240 src/scconfig.kcfg:90
-#, fuzzy, kde-format
-#| msgid "Automatically clear fixed errors"
+#, kde-format
 msgid "Automatically clear fixed errors"
 msgstr "Automaticky vymazat opravené chyby"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_grpGeneral)
 #: src/configs/generalconfigwidget.ui:17 src/configs/playerconfigwidget.ui:17
-#, fuzzy, kde-format
-#| msgid "General"
+#, kde-format
 msgid "General"
 msgstr "Obecné"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutomaticVideoLoad)
 #: src/configs/generalconfigwidget.ui:26
-#, fuzzy, kde-format
-#| msgid "Automatically load video file when opening a subtitle"
+#, kde-format
 msgid "Automatically load video file when opening a subtitle"
 msgstr "Automaticky zapnout video při otevírání titulků"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_DefaultSubtitlesEncoding)
 #: src/configs/generalconfigwidget.ui:33
-#, fuzzy, kde-format
-#| msgid "Defau&lt subtitles encoding:"
+#, kde-format
 msgid "Defau&lt subtitles encoding:"
 msgstr "Výchozí kódování titu&lků:"
 
 #. i18n: ectx: property (currentText), widget (QComboBox, kcfg_TextLineBreak)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_TextLineBreak)
 #: src/configs/generalconfigwidget.ui:43 src/configs/generalconfigwidget.ui:47
-#, fuzzy, kde-format
-#| msgid "UNIX (LF)"
+#, kde-format
 msgid "UNIX (LF)"
 msgstr "UNIX (LF)"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_TextLineBreak)
 #: src/configs/generalconfigwidget.ui:52
-#, fuzzy, kde-format
-#| msgid "Windows (CRLF)"
+#, kde-format
 msgid "Windows (CRLF)"
 msgstr "Windows (CRLF)"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_TextLineBreak)
 #: src/configs/generalconfigwidget.ui:57
-#, fuzzy, kde-format
-#| msgid "Macintosh (CR)"
+#, kde-format
 msgid "Macintosh (CR)"
 msgstr "Macintosh (CR)"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_TextLineBreak)
 #: src/configs/generalconfigwidget.ui:65
-#, fuzzy, kde-format
-#| msgid "Line break character:"
+#, kde-format
 msgid "Line break character:"
 msgstr "Znak ukončení řádku:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_grpSubtitleLine)
 #: src/configs/generalconfigwidget.ui:78
-#, fuzzy, kde-format
-#| msgid "Subtitle Line"
+#, kde-format
 msgid "Subtitle Line"
 msgstr "Řádek titulků"
 
 #. i18n: ectx: property (text), widget (QLabel, label_LineDuration)
 #: src/configs/generalconfigwidget.ui:84
-#, fuzzy, kde-format
-#| msgid "Default subtitle line duration:"
+#, kde-format
 msgid "Default subtitle line duration:"
 msgstr "Výchozí doba řádku titulků:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/configs/generalconfigwidget.ui:94
-#, fuzzy, kde-format
-#| msgid "On double click, &jump to show time minus:"
+#, kde-format
 msgid "On double click, &jump to show time minus:"
 msgstr "Při dvojkliku &skočit na čas zobrazení mínus:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_LinePause)
 #: src/configs/generalconfigwidget.ui:104
-#, fuzzy, kde-format
-#| msgid "Default pause between subtitle lines:"
+#, kde-format
 msgid "Default pause between subtitle lines:"
 msgstr "Výchozí pauza mezi řádky titulků:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: src/configs/generalconfigwidget.ui:144
-#, fuzzy, kde-format
-#| msgid "Ju&mp to prev/next line offset:"
+#, kde-format
 msgid "Ju&mp to prev/next line offset:"
 msgstr "Sk&ok na odchylku předchozího/dalšího řádku:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_grpQuickActions)
 #: src/configs/generalconfigwidget.ui:167
-#, fuzzy, kde-format
-#| msgid "Quick Actions"
+#, kde-format
 msgid "Quick Actions"
 msgstr "Rychlé akce"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #: src/configs/generalconfigwidget.ui:193
-#, fuzzy, kde-format
-#| msgid "Compensation for captured &video times:"
+#, kde-format
 msgid "Compensation for captured &video times:"
 msgstr "Kompenzace pro zachycené časy &videa:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: src/configs/generalconfigwidget.ui:203
-#, fuzzy, kde-format
-#| msgid "Ti&me shift for selected lines:"
+#, kde-format
 msgid "Ti&me shift for selected lines:"
 msgstr "Časový posu&n pro vybrané řádky:"
 
@@ -1525,23 +1496,20 @@ msgstr "<p>Příliš žluťoučký kůň<br/>úpěl ďábelské ódy</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_UnpauseOnDoubleClick)
 #: src/configs/playerconfigwidget.ui:23
-#, fuzzy, kde-format
-#| msgid "Resume playback after line double click"
+#, kde-format
 msgid "Resume playback after line double click"
 msgstr "Znovu přehrávat po dvojkliku na řádek"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_SeekJumpLength)
 #: src/configs/playerconfigwidget.ui:30
-#, fuzzy, kde-format
-#| msgid "Seconds to &jump on seek:"
+#, kde-format
 msgid "Seconds to &jump on seek:"
 msgstr "Počet sekund při &posunu:"
 
 #. i18n: ectx: label, entry (VideoAutoPlay), group (VideoPlayer)
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_VideoAutoPlay)
 #: src/configs/playerconfigwidget.ui:50 src/scconfig.kcfg:196
-#, fuzzy, kde-format
-#| msgid "Start playing video when loaded"
+#, kde-format
 msgid "Start playing video when loaded"
 msgstr "Začít přehrávat video při načtení"
 
@@ -1553,101 +1521,85 @@ msgstr "Zobraz prvek pro nastavení pozice"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_StepJumpLength)
 #: src/configs/playerconfigwidget.ui:64
-#, fuzzy, kde-format
-#| msgid "Fra&me step amount:"
+#, kde-format
 msgid "Fra&me step amount:"
 msgstr "Počet sní&mků v kroku:"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_VolumeAmplification)
 #: src/configs/playerconfigwidget.ui:74
-#, fuzzy, kde-format
-#| msgid "Volume amplification:"
+#, kde-format
 msgid "Volume amplification:"
 msgstr "Zesílení hlasitosti:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_grpSubtitles)
 #: src/configs/playerconfigwidget.ui:122
-#, fuzzy, kde-format
-#| msgid "Subtitles"
+#, kde-format
 msgid "Subtitles"
 msgstr "Titulky"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_OutlineColor)
 #: src/configs/playerconfigwidget.ui:138
-#, fuzzy, kde-format
-#| msgid "Outline color:"
+#, kde-format
 msgid "Outline color:"
 msgstr "Obrysová barva:"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_FontColor)
 #: src/configs/playerconfigwidget.ui:151
-#, fuzzy, kde-format
-#| msgid "Te&xt color:"
+#, kde-format
 msgid "Te&xt color:"
 msgstr "Barva te&xtu:"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_FontFamily)
 #: src/configs/playerconfigwidget.ui:164
-#, fuzzy, kde-format
-#| msgid "Font family:"
+#, kde-format
 msgid "Font family:"
 msgstr "Typ písma:"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_OutlineWidth)
 #: src/configs/playerconfigwidget.ui:177
-#, fuzzy, kde-format
-#| msgid "Outline width:"
+#, kde-format
 msgid "Outline width:"
 msgstr "Obrysová šířka:"
 
 #. i18n: ectx: property (text), widget (QLabel, lab_FontSize)
 #: src/configs/playerconfigwidget.ui:187
-#, fuzzy, kde-format
-#| msgid "Font si&ze:"
+#, kde-format
 msgid "Font si&ze:"
 msgstr "Velikost &písma:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_grpPreview)
 #: src/configs/playerconfigwidget.ui:203
-#, fuzzy, kde-format
-#| msgid "Subtitles Preview"
+#, kde-format
 msgid "Subtitles Preview"
 msgstr "Náhled titulků"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: src/configs/waveformconfigwidget.ui:17
-#, fuzzy, kde-format
-#| msgid "Waveform Display"
+#, kde-format
 msgid "Waveform Display"
 msgstr "Zobrazení křivky"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_wfSmoothScroll)
 #: src/configs/waveformconfigwidget.ui:23
-#, fuzzy, kde-format
-#| msgid "Smooth Scrolling"
+#, kde-format
 msgid "Smooth Scrolling"
 msgstr "Jemné posouvání"
 
 #. i18n: ectx: property (text), widget (QLabel, label_12)
 #: src/configs/waveformconfigwidget.ui:49
-#, fuzzy, kde-format
-#| msgid "Outer color:"
+#, kde-format
 msgid "Outer color:"
 msgstr "Vnější barva:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_11)
 #: src/configs/waveformconfigwidget.ui:78
-#, fuzzy, kde-format
-#| msgid "Inner color:"
+#, kde-format
 msgid "Inner color:"
 msgstr "Vnitřní barva:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_wfAutoscrollPadding)
 #: src/configs/waveformconfigwidget.ui:104
-#, fuzzy, kde-format
-#| msgid ""
-#| "Autoscroll page when play position reaches ScrollPadding distance "
-#| "(percentage) from page border"
+#, kde-format
 msgid ""
 "Autoscroll page when play position reaches ScrollPadding distance "
 "(percentage) from page border"
@@ -1657,71 +1609,61 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_wfAutoscrollPadding)
 #: src/configs/waveformconfigwidget.ui:107
-#, fuzzy, kde-format
-#| msgid "Auto Scroll Padding:"
+#, kde-format
 msgid "Auto Scroll Padding:"
 msgstr "Zadaná hranice automatického posunu:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_grpGeneral)
 #: src/configs/waveformconfigwidget.ui:120
-#, fuzzy, kde-format
-#| msgid "Subtitle Display"
+#, kde-format
 msgid "Subtitle Display"
 msgstr "Zobrazení titulků"
 
 #. i18n: ectx: property (text), widget (QLabel, label_14)
 #: src/configs/waveformconfigwidget.ui:148
-#, fuzzy, kde-format
-#| msgid "Subtitle border color:"
+#, kde-format
 msgid "Subtitle border color:"
 msgstr "Barva hranice titulků:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_16)
 #: src/configs/waveformconfigwidget.ui:158
-#, fuzzy, kde-format
-#| msgid "Selected background color:"
+#, kde-format
 msgid "Selected background color:"
 msgstr "Barva pozadí výběru:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_15)
 #: src/configs/waveformconfigwidget.ui:168
-#, fuzzy, kde-format
-#| msgid "Subtitle border width:"
+#, kde-format
 msgid "Subtitle border width:"
 msgstr "Šířka hranice titulků:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_13)
 #: src/configs/waveformconfigwidget.ui:178
-#, fuzzy, kde-format
-#| msgid "Subtitle background color:"
+#, kde-format
 msgid "Subtitle background color:"
 msgstr "Barva pozadí titulků:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_17)
 #: src/configs/waveformconfigwidget.ui:207
-#, fuzzy, kde-format
-#| msgid "Selected border color:"
+#, kde-format
 msgid "Selected border color:"
 msgstr "Barva hranice výběru:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: src/configs/waveformconfigwidget.ui:258
-#, fuzzy, kde-format
-#| msgid "Text Font and Colors"
+#, kde-format
 msgid "Text Font and Colors"
 msgstr "Písmo a barvy"
 
 #. i18n: ectx: property (text), widget (QLabel, label_21)
 #: src/configs/waveformconfigwidget.ui:264
-#, fuzzy, kde-format
-#| msgid "Subtitle font family:"
+#, kde-format
 msgid "Subtitle font family:"
 msgstr "Typ písma titulků:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_22)
 #: src/configs/waveformconfigwidget.ui:277
-#, fuzzy, kde-format
-#| msgid "Subtitle number font size:"
+#, kde-format
 msgid "Subtitle number font size:"
 msgstr "Velikost písma čísla titulků:"
 
@@ -1729,50 +1671,43 @@ msgstr "Velikost písma čísla titulků:"
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_wfSubTextFontSize)
 #: src/configs/waveformconfigwidget.ui:287
 #: src/configs/waveformconfigwidget.ui:333
-#, fuzzy, kde-format
-#| msgid " pt"
+#, kde-format
 msgid " pt"
 msgstr " bodů"
 
 #. i18n: ectx: property (text), widget (QLabel, label_23)
 #: src/configs/waveformconfigwidget.ui:294
-#, fuzzy, kde-format
-#| msgid "Subtitle Number Color"
+#, kde-format
 msgid "Subtitle Number Color"
 msgstr "Barva písma čísla titulků"
 
 #. i18n: ectx: property (text), widget (QLabel, label_24)
 #: src/configs/waveformconfigwidget.ui:323
-#, fuzzy, kde-format
-#| msgid "Subtitle text font size:"
+#, kde-format
 msgid "Subtitle text font size:"
 msgstr "Velikost písma titulků:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_25)
 #: src/configs/waveformconfigwidget.ui:340
-#, fuzzy, kde-format
-#| msgid "Subtitle Text Color:"
+#, kde-format
 msgid "Subtitle Text Color:"
 msgstr "Barva textu titulků:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: src/configs/waveformconfigwidget.ui:372
-#, fuzzy, kde-format
-#| msgid "Line Indicators"
+#, kde-format
 msgid "Line Indicators"
 msgstr "Ukazatel řádku"
 
 #. i18n: ectx: property (text), widget (QLabel, label_31)
 #: src/configs/waveformconfigwidget.ui:378
-#, fuzzy, kde-format
-#| msgid "Player position color:"
+#, kde-format
 msgid "Player position color:"
 msgstr "Barva pozice přehrávače:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_32)
 #: src/configs/waveformconfigwidget.ui:388
-#, fuzzy, kde-format
-#| msgid "Mouse indicator color:"
+#, kde-format
 msgid "Mouse indicator color:"
 msgstr "Barva ukazatele myši:"
 
@@ -2430,22 +2365,19 @@ msgstr "Zjištěno"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, EncodingDetectDialog)
 #: src/dialogs/encodingdetectdialog.ui:14
-#, fuzzy, kde-format
-#| msgid "Confirm detected subtitle encoding"
+#, kde-format
 msgid "Confirm detected subtitle encoding"
 msgstr "Potvrdit detekované kódovaní titulků"
 
 #. i18n: ectx: property (text), widget (QLabel, encodingLabel)
 #: src/dialogs/encodingdetectdialog.ui:30
-#, fuzzy, kde-format
-#| msgid "Encoding"
+#, kde-format
 msgid "Encoding"
 msgstr "Kódování"
 
 #. i18n: ectx: property (text), widget (QLabel, previewLabel)
 #: src/dialogs/encodingdetectdialog.ui:57
-#, fuzzy, kde-format
-#| msgid "Preview"
+#, kde-format
 msgid "Preview"
 msgstr "Náhled"
 
@@ -2586,16 +2518,14 @@ msgstr "Posunout novou část zpět po rozdělení"
 
 #. i18n: ectx: property (text), widget (QLabel, labClass)
 #: src/dialogs/subtitleclassdialog.ui:30
-#, fuzzy, kde-format
-#| msgid "Space separated list of CSS classes:"
+#, kde-format
 msgid "Space separated list of CSS classes:"
 msgstr "Čárkou oddělený seznam tříd CSS:"
 
 #. i18n: CSS
 #. i18n: ectx: property (placeholderText), widget (QComboBox, classList)
 #: src/dialogs/subtitleclassdialog.ui:52
-#, fuzzy, kde-format
-#| msgid "Class"
+#, kde-format
 msgid "Class"
 msgstr "Třída"
 
@@ -2606,16 +2536,14 @@ msgstr "Výchozí barva"
 
 #. i18n: ectx: property (text), widget (QLabel, labVoice)
 #: src/dialogs/subtitlevoicedialog.ui:30
-#, fuzzy, kde-format
-#| msgid "Person name or voice title:"
+#, kde-format
 msgid "Person name or voice title:"
 msgstr "Jméno osoby nebo popis hlasu:"
 
 #. i18n: CSS
 #. i18n: ectx: property (placeholderText), widget (QComboBox, voiceList)
 #: src/dialogs/subtitlevoicedialog.ui:52
-#, fuzzy, kde-format
-#| msgid "Voice"
+#, kde-format
 msgid "Voice"
 msgstr "Hlas"
 
@@ -2710,57 +2638,49 @@ msgstr ""
 #. i18n: ectx: property (windowTitle), widget (QDialog, VobSubInputProcessDialog)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:14
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:14
-#, fuzzy, kde-format
-#| msgid "VobSub Import"
+#, kde-format
 msgid "VobSub Import"
 msgstr "Import z VobSubu"
 
 #. i18n: ectx: property (text), widget (QLabel, labelStream)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:20
-#, fuzzy, kde-format
-#| msgid "Stream / Language"
+#, kde-format
 msgid "Stream / Language"
 msgstr "Stopa / Jazyk"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPostProc)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:30
-#, fuzzy, kde-format
-#| msgid "Post Processing"
+#, kde-format
 msgid "Post Processing"
 msgstr "Zpracování po načtení"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ppSpaceNumber)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:36
-#, fuzzy, kde-format
-#| msgid "Fix space between numbers"
+#, kde-format
 msgid "Fix space between numbers"
 msgstr "Opravit mezery u číslic"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ppSpacePunct)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:46
-#, fuzzy, kde-format
-#| msgid "Fix space around punctuation (.,;:?!)"
+#, kde-format
 msgid "Fix space around punctuation (.,;:?!)"
 msgstr "Opravit mezery u interpunkce (.,;:?!)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ppSpaceParen)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:56
-#, fuzzy, kde-format
-#| msgid "Fix space around quotes and parentheses (\"()[]{})"
+#, kde-format
 msgid "Fix space around quotes and parentheses (\"()[]{})"
 msgstr "Opravit mezery u uvozovek a závorek (\"()[]{})"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ppAposQuote)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:66
-#, fuzzy, kde-format
-#| msgid "Fix double apostrophes/quotes"
+#, kde-format
 msgid "Fix double apostrophes/quotes"
 msgstr "Opravit jednoduché/dvojité uvozovky"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ppCharsOCR)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:76
-#, fuzzy, kde-format
-#| msgid "Fix i <-> l, 0 <-> O mistakes"
+#, kde-format
 msgid "Fix i <-> l, 0 <-> O mistakes"
 msgstr "Opravit chyby u i <-> l, 0 <-> O"
 
@@ -2768,15 +2688,13 @@ msgstr "Opravit chyby u i <-> l, 0 <-> O"
 #: src/formats/vobsub/vobsubinputinitdialog.ui:112
 #: src/translate/deeplengine.ui:104 src/translate/googlecloudengine.ui:91
 #: src/translate/mintengine.ui:92
-#, fuzzy, kde-format
-#| msgid "Settings"
+#, kde-format
 msgid "Settings"
 msgstr "Nastavení"
 
 #. i18n: ectx: property (text), widget (QLabel, labWhitespace)
 #: src/formats/vobsub/vobsubinputinitdialog.ui:118
-#, fuzzy, kde-format
-#| msgid "Whitespace detection threshold (pixels)"
+#, kde-format
 msgid "Whitespace detection threshold (pixels)"
 msgstr "Prahová hodnota pro detekci mezer (v pixelech)"
 
@@ -2787,85 +2705,73 @@ msgstr "Chyba VobSubu"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpText)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:26
-#, fuzzy, kde-format
-#| msgid "Enter character(s)"
+#, kde-format
 msgid "Enter character(s)"
 msgstr "Vložit znak(y)"
 
 #. i18n: ectx: property (text), widget (QLabel, symbolLabel)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:35
-#, fuzzy, kde-format
-#| msgid "S&ymbols:"
+#, kde-format
 msgid "S&ymbols:"
 msgstr "S&ymboly:"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, symbolCount)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:45
-#, fuzzy, kde-format
-#| msgid "Up/Down: change value"
+#, kde-format
 msgid "Up/Down: change value"
 msgstr "Nahoru/Dolů: změnit hodnotu"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnOk)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:143
-#, fuzzy, kde-format
-#| msgid "OK"
+#, kde-format
 msgid "OK"
 msgstr "OK"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, btnPrevImage)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:198
-#, fuzzy, kde-format
-#| msgid "Ctrl+Shift+Left"
+#, kde-format
 msgid "Ctrl+Shift+Left"
 msgstr "Ctrl+Shift+Levá"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnPrevImage)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:201
-#, fuzzy, kde-format
-#| msgid "Prev Image"
+#, kde-format
 msgid "Prev Image"
 msgstr "Předchozí obraz"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, btnPrevSymbol)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:214
-#, fuzzy, kde-format
-#| msgid "Ctrl+Left"
+#, kde-format
 msgid "Ctrl+Left"
 msgstr "Ctrl+Levá"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnPrevSymbol)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:217
-#, fuzzy, kde-format
-#| msgid "Prev Symbol"
+#, kde-format
 msgid "Prev Symbol"
 msgstr "Předchozí symbol"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, btnNextSymbol)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:230
-#, fuzzy, kde-format
-#| msgid "Ctrl+Right"
+#, kde-format
 msgid "Ctrl+Right"
 msgstr "Ctrl+Pravá"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnNextSymbol)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:233
-#, fuzzy, kde-format
-#| msgid "Next Symbol"
+#, kde-format
 msgid "Next Symbol"
 msgstr "Další Symbol"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, btnNextImage)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:243
-#, fuzzy, kde-format
-#| msgid "Ctrl+Shift+Right"
+#, kde-format
 msgid "Ctrl+Shift+Right"
 msgstr "Ctrl+Shift+Pravá"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnNextImage)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:246
-#, fuzzy, kde-format
-#| msgid "Next Image"
+#, kde-format
 msgid "Next Image"
 msgstr "Následující obrázek"
 
@@ -2878,8 +2784,7 @@ msgstr "Přerušit"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPreview)
 #: src/formats/vobsub/vobsubinputprocessdialog.ui:294
-#, fuzzy, kde-format
-#| msgid "Subtitle Image"
+#, kde-format
 msgid "Subtitle Image"
 msgstr "Obraz titulků"
 
@@ -2993,29 +2898,25 @@ msgstr "Zápatí"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, SubtitlePositionWidget)
 #: src/gui/subtitlemeta/subtitlepositionwidget.ui:14
-#, fuzzy, kde-format
-#| msgid "Form"
+#, kde-format
 msgid "Form"
 msgstr "Formulář"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpHAlign)
 #: src/gui/subtitlemeta/subtitlepositionwidget.ui:20
-#, fuzzy, kde-format
-#| msgid "Horizontal Alignment"
+#, kde-format
 msgid "Horizontal Alignment"
 msgstr "Vodorovné zarovnání"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpVAlign)
 #: src/gui/subtitlemeta/subtitlepositionwidget.ui:103
-#, fuzzy, kde-format
-#| msgid "Vertical Alignment"
+#, kde-format
 msgid "Vertical Alignment"
 msgstr "Svislé zarovnání"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPosition)
 #: src/gui/subtitlemeta/subtitlepositionwidget.ui:164
-#, fuzzy, kde-format
-#| msgid "Position/Size"
+#, kde-format
 msgid "Position/Size"
 msgstr "Pozice/Velikost"
 
@@ -3027,8 +2928,7 @@ msgstr "Pozice/Velikost"
 #: src/gui/subtitlemeta/subtitlepositionwidget.ui:180
 #: src/gui/subtitlemeta/subtitlepositionwidget.ui:190
 #: src/gui/subtitlemeta/subtitlepositionwidget.ui:200
-#, fuzzy, no-c-format, kde-format
-#| msgid "%"
+#, no-c-format, kde-format
 msgid "%"
 msgstr "%"
 
@@ -3282,213 +3182,181 @@ msgstr "Styly a komentáře"
 
 #. i18n: ectx: label, entry (DefaultSubtitlesEncoding), group (General)
 #: src/scconfig.kcfg:10
-#, fuzzy, kde-format
-#| msgid "Default Subtitles Encoding"
+#, kde-format
 msgid "Default Subtitles Encoding"
 msgstr "Výchozí kódování titulků"
 
 #. i18n: ectx: label, entry (TextLineBreak), group (General)
 #: src/scconfig.kcfg:14
-#, fuzzy, kde-format
-#| msgid "Line Break Character"
+#, kde-format
 msgid "Line Break Character"
 msgstr "Znak ukončení řádku"
 
 #. i18n: ectx: label, entry (SeekOffsetOnDoubleClick), group (General)
 #: src/scconfig.kcfg:18
-#, fuzzy, kde-format
-#| msgid "Seek Offset On Double Click"
+#, kde-format
 msgid "Seek Offset On Double Click"
 msgstr "Interval posunu při dvojkliku"
 
 #. i18n: ectx: label, entry (JumpLineOffset), group (General)
 #: src/scconfig.kcfg:22
-#, fuzzy, kde-format
-#| msgid "Jump to prev/next line offset"
+#, kde-format
 msgid "Jump to prev/next line offset"
 msgstr "Skok na odchylku předchozího/dalšího řádku"
 
 #. i18n: ectx: label, entry (UnpauseOnDoubleClick), group (General)
 #: src/scconfig.kcfg:26
-#, fuzzy, kde-format
-#| msgid "Unpause On Double Click"
+#, kde-format
 msgid "Unpause On Double Click"
 msgstr "Pokračovat v přehrávání při dvojkliku"
 
 #. i18n: ectx: label, entry (AutomaticVideoLoad), group (General)
 #: src/scconfig.kcfg:30
-#, fuzzy, kde-format
-#| msgid "Automatic Video Load"
+#, kde-format
 msgid "Automatic Video Load"
 msgstr "Automatické spuštění videa"
 
 #. i18n: ectx: label, entry (LinesQuickShiftAmount), group (General)
 #: src/scconfig.kcfg:35
-#, fuzzy, kde-format
-#| msgid "Lines Quick Shift Amount"
+#, kde-format
 msgid "Lines Quick Shift Amount"
 msgstr "Počet řádků při rychlém posunu"
 
 #. i18n: ectx: label, entry (GrabbedPositionCompensation), group (General)
 #: src/scconfig.kcfg:39
-#, fuzzy, kde-format
-#| msgid "Grabbed Position Compensation"
+#, kde-format
 msgid "Grabbed Position Compensation"
 msgstr "Kompenzace zachycené pozice"
 
 #. i18n: ectx: label, entry (LineDuration), group (General)
 #: src/scconfig.kcfg:44
-#, fuzzy, kde-format
-#| msgid "Default subtitle line duration"
+#, kde-format
 msgid "Default subtitle line duration"
 msgstr "Výchozí doba řádku titulků"
 
 #. i18n: ectx: label, entry (LinePause), group (General)
 #: src/scconfig.kcfg:48
-#, fuzzy, kde-format
-#| msgid "Default duration between subtitle lines"
+#, kde-format
 msgid "Default duration between subtitle lines"
 msgstr "Výchozí doba mezi řádky titulků"
 
 #. i18n: ectx: label, entry (MaxCharacters), group (Error Check)
 #: src/scconfig.kcfg:55
-#, fuzzy, kde-format
-#| msgid "Maximum number of characters"
+#, kde-format
 msgid "Maximum number of characters"
 msgstr "Maximální počet znaků"
 
 #. i18n: ectx: label, entry (MaxLines), group (Error Check)
 #: src/scconfig.kcfg:59
-#, fuzzy, kde-format
-#| msgid "Maximum number of lines"
+#, kde-format
 msgid "Maximum number of lines"
 msgstr "Maximální počet řádků"
 
 #. i18n: ectx: label, entry (MaxCharactersPerLine), group (Error Check)
 #: src/scconfig.kcfg:63
-#, fuzzy, kde-format
-#| msgid "Maximum number of characters per line"
+#, kde-format
 msgid "Maximum number of characters per line"
 msgstr "Maximální počet znaků na řádek"
 
 #. i18n: ectx: label, entry (MinDuration), group (Error Check)
 #: src/scconfig.kcfg:68
-#, fuzzy, kde-format
-#| msgid "Minimum duration"
+#, kde-format
 msgid "Minimum duration"
 msgstr "Minimální doba"
 
 #. i18n: ectx: label, entry (MaxDuration), group (Error Check)
 #: src/scconfig.kcfg:72
-#, fuzzy, kde-format
-#| msgid "Maximum duration"
+#, kde-format
 msgid "Maximum duration"
 msgstr "Maximální doba"
 
 #. i18n: ectx: label, entry (MinDurationPerCharacter), group (Error Check)
 #: src/scconfig.kcfg:77
-#, fuzzy, kde-format
-#| msgid "Minimum duration per character"
+#, kde-format
 msgid "Minimum duration per character"
 msgstr "Minimální doba na znak"
 
 #. i18n: ectx: label, entry (IdealDurationPerCharacter), group (Error Check)
 #: src/scconfig.kcfg:81
-#, fuzzy, kde-format
-#| msgid "Ideal duration per character"
+#, kde-format
 msgid "Ideal duration per character"
 msgstr "Ideální doba na znak"
 
 #. i18n: ectx: label, entry (MaxDurationPerCharacter), group (Error Check)
 #: src/scconfig.kcfg:85
-#, fuzzy, kde-format
-#| msgid "Maximum duration per character"
+#, kde-format
 msgid "Maximum duration per character"
 msgstr "Maximální doba na znak"
 
 #. i18n: ectx: label, entry (DefaultLanguage), group (Spelling)
 #: src/scconfig.kcfg:97
-#, fuzzy, kde-format
-#| msgid "Default Language"
+#, kde-format
 msgid "Default Language"
 msgstr "Výchozí jazyk"
 
 #. i18n: ectx: label, entry (autodetectLanguage), group (Spelling)
 #: src/scconfig.kcfg:101
-#, fuzzy, kde-format
-#| msgid "Auto detect language"
+#, kde-format
 msgid "Auto detect language"
 msgstr "Automaticky rozpoznat jazyk"
 
 #. i18n: ectx: label, entry (DefaultClient), group (Spelling)
 #: src/scconfig.kcfg:105
-#, fuzzy, kde-format
-#| msgid "Default client"
+#, kde-format
 msgid "Default client"
 msgstr "Výchozí klient"
 
 #. i18n: ectx: label, entry (backgroundCheckerEnabled), group (Spelling)
 #: src/scconfig.kcfg:109
-#, fuzzy, kde-format
-#| msgid "Background checker enabled"
+#, kde-format
 msgid "Background checker enabled"
 msgstr "Funkce kontroly pozadí zapnuta"
 
 #. i18n: ectx: label, entry (checkerEnabledByDefault), group (Spelling)
 #: src/scconfig.kcfg:113
-#, fuzzy, kde-format
-#| msgid "Checker enabled by default"
+#, kde-format
 msgid "Checker enabled by default"
 msgstr "Kontrola zapnuta jako výchozí"
 
 #. i18n: ectx: label, entry (skipUppercase), group (Spelling)
 #: src/scconfig.kcfg:117
-#, fuzzy, kde-format
-#| msgid "Skip uppercase"
+#, kde-format
 msgid "Skip uppercase"
 msgstr "Přeskakovat velká písmena"
 
 #. i18n: ectx: label, entry (skipRunTogether), group (Spelling)
 #: src/scconfig.kcfg:121
-#, fuzzy, kde-format
-#| msgid "Skip Run Together"
+#, kde-format
 msgid "Skip Run Together"
 msgstr "Přeskočit Run Together"
 
 #. i18n: ectx: label, entry (wfInnerColor), group (Waveform Widget)
 #: src/scconfig.kcfg:128
-#, fuzzy, kde-format
-#| msgid "Waveform Inner Color"
+#, kde-format
 msgid "Waveform Inner Color"
 msgstr "Vnitřní barva křivky"
 
 #. i18n: ectx: label, entry (wfOuterColor), group (Waveform Widget)
 #: src/scconfig.kcfg:132
-#, fuzzy, kde-format
-#| msgid "Waveform Outer Color"
+#, kde-format
 msgid "Waveform Outer Color"
 msgstr "Vnější barva křivky"
 
 #. i18n: ectx: label, entry (wfSmoothScroll), group (Waveform Widget)
 #: src/scconfig.kcfg:136
-#, fuzzy, kde-format
-#| msgid "Waveform Smooth Scrolling"
+#, kde-format
 msgid "Waveform Smooth Scrolling"
 msgstr "Jemné posouvání křivky"
 
 #. i18n: ectx: label, entry (wfAutoscrollPadding), group (Waveform Widget)
 #: src/scconfig.kcfg:140
-#, fuzzy, kde-format
-#| msgid "Autoscroll Padding"
+#, kde-format
 msgid "Autoscroll Padding"
 msgstr "Zadaná hranice automatického posunu"
 
 #. i18n: ectx: whatsthis, entry (wfAutoscrollPadding), group (Waveform Widget)
 #: src/scconfig.kcfg:142
-#, fuzzy, kde-format
-#| msgid ""
-#| "Autoscroll page when play position reaches ScrollPadding distance "
-#| "(percentage) from page border."
+#, kde-format
 msgid ""
 "Autoscroll page when play position reaches ScrollPadding distance "
 "(percentage) from page border."
@@ -3498,156 +3366,134 @@ msgstr ""
 
 #. i18n: ectx: label, entry (wfSubBackground), group (Waveform Widget)
 #: src/scconfig.kcfg:145
-#, fuzzy, kde-format
-#| msgid "Waveform Subtitle Background Color"
+#, kde-format
 msgid "Waveform Subtitle Background Color"
 msgstr "Barva pozadí titulků křivky"
 
 #. i18n: ectx: label, entry (wfSubBorder), group (Waveform Widget)
 #: src/scconfig.kcfg:149
-#, fuzzy, kde-format
-#| msgid "Waveform Subtitle Border Color"
+#, kde-format
 msgid "Waveform Subtitle Border Color"
 msgstr "Barva hranice titulků křivky"
 
 #. i18n: ectx: label, entry (wfSubBorderWidth), group (Waveform Widget)
 #: src/scconfig.kcfg:153
-#, fuzzy, kde-format
-#| msgid "Waveform Subtitle Border Width"
+#, kde-format
 msgid "Waveform Subtitle Border Width"
 msgstr "Šířka hranice titulků křivky"
 
 #. i18n: ectx: label, entry (wfSelBackground), group (Waveform Widget)
 #: src/scconfig.kcfg:157
-#, fuzzy, kde-format
-#| msgid "Waveform Selected Subtitle Background Color"
+#, kde-format
 msgid "Waveform Selected Subtitle Background Color"
 msgstr "Barva pozadí vybraných titulků křivky"
 
 #. i18n: ectx: label, entry (wfSelBorder), group (Waveform Widget)
 #: src/scconfig.kcfg:161
-#, fuzzy, kde-format
-#| msgid "Waveform Selected Subtitle Border Color"
+#, kde-format
 msgid "Waveform Selected Subtitle Border Color"
 msgstr "Barva hranice vybraných titulků křivky"
 
 #. i18n: ectx: label, entry (wfFontFamily), group (Waveform Widget)
 #. i18n: ectx: label, entry (FontFamily), group (VideoPlayer)
 #: src/scconfig.kcfg:165 src/scconfig.kcfg:217
-#, fuzzy, kde-format
-#| msgid "Font Family"
+#, kde-format
 msgid "Font Family"
 msgstr "Typ písma"
 
 #. i18n: ectx: label, entry (wfSubNumberFontSize), group (Waveform Widget)
 #: src/scconfig.kcfg:169
-#, fuzzy, kde-format
-#| msgid "Subtitle Number Font Size"
+#, kde-format
 msgid "Subtitle Number Font Size"
 msgstr "Velikost písma čísla titulků"
 
 #. i18n: ectx: label, entry (wfSubNumberColor), group (Waveform Widget)
 #: src/scconfig.kcfg:173
-#, fuzzy, kde-format
-#| msgid "Subtitle Number Font Color"
+#, kde-format
 msgid "Subtitle Number Font Color"
 msgstr "Barva písma čísla titulků"
 
 #. i18n: ectx: label, entry (wfSubTextFontSize), group (Waveform Widget)
 #: src/scconfig.kcfg:177
-#, fuzzy, kde-format
-#| msgid "Subtitle Text Font Size"
+#, kde-format
 msgid "Subtitle Text Font Size"
 msgstr "Velikost písma titulků"
 
 #. i18n: ectx: label, entry (wfSubTextColor), group (Waveform Widget)
 #: src/scconfig.kcfg:181
-#, fuzzy, kde-format
-#| msgid "Subtitle Text Font Color"
+#, kde-format
 msgid "Subtitle Text Font Color"
 msgstr "Barva písma titulků"
 
 #. i18n: ectx: label, entry (wfMouseLocation), group (Waveform Widget)
 #: src/scconfig.kcfg:185
-#, fuzzy, kde-format
-#| msgid "Mouse Location Line Color"
+#, kde-format
 msgid "Mouse Location Line Color"
 msgstr "Barva řádku při najetí myší"
 
 #. i18n: ectx: label, entry (wfPlayLocation), group (Waveform Widget)
 #: src/scconfig.kcfg:189
-#, fuzzy, kde-format
-#| msgid "Play Location Line Color"
+#, kde-format
 msgid "Play Location Line Color"
 msgstr "Barva přehrávaného řádku"
 
 #. i18n: ectx: label, entry (SeekJumpLength), group (VideoPlayer)
 #: src/scconfig.kcfg:200
-#, fuzzy, kde-format
-#| msgid "Jump length on seek"
+#, kde-format
 msgid "Jump length on seek"
 msgstr "Délka skoku při posunu"
 
 #. i18n: ectx: label, entry (StepJumpLength), group (VideoPlayer)
 #: src/scconfig.kcfg:204
-#, fuzzy, kde-format
-#| msgid "Amount of frames to skip when stepping"
+#, kde-format
 msgid "Amount of frames to skip when stepping"
 msgstr "Počet snímků přeskočení při krokování"
 
 #. i18n: ectx: label, entry (ShowPositionTimeEdit), group (VideoPlayer)
 #: src/scconfig.kcfg:208
-#, fuzzy, kde-format
-#| msgid "Show editable time position"
+#, kde-format
 msgid "Show editable time position"
 msgstr "Zobrazit prvek pro nastavení pozice"
 
 #. i18n: ectx: label, entry (VolumeAmplification), group (VideoPlayer)
 #: src/scconfig.kcfg:212
-#, fuzzy, kde-format
-#| msgid "Volume Amplification"
+#, kde-format
 msgid "Volume Amplification"
 msgstr "Zesílení hlasitosti"
 
 #. i18n: ectx: label, entry (FontSize), group (VideoPlayer)
 #: src/scconfig.kcfg:221
-#, fuzzy, kde-format
-#| msgid "Font Size"
+#, kde-format
 msgid "Font Size"
 msgstr "Velikost písma"
 
 #. i18n: ectx: label, entry (FontColor), group (VideoPlayer)
 #: src/scconfig.kcfg:225
-#, fuzzy, kde-format
-#| msgid "Font Color"
+#, kde-format
 msgid "Font Color"
 msgstr "Barva písma"
 
 #. i18n: ectx: label, entry (OutlineColor), group (VideoPlayer)
 #: src/scconfig.kcfg:229
-#, fuzzy, kde-format
-#| msgid "Outline Color"
+#, kde-format
 msgid "Outline Color"
 msgstr "Barva obrysové čáry"
 
 #. i18n: ectx: label, entry (OutlineWidth), group (VideoPlayer)
 #: src/scconfig.kcfg:233
-#, fuzzy, kde-format
-#| msgid "Outline Width"
+#, kde-format
 msgid "Outline Width"
 msgstr "Šířka obrysové čáry"
 
 #. i18n: ectx: label, entry (translateEngine), group (Translation)
 #: src/scconfig.kcfg:240
-#, fuzzy, kde-format
-#| msgid "Last used translate engine"
+#, kde-format
 msgid "Last used translate engine"
 msgstr "Poslední použitý překladatelský nástroj"
 
 #. i18n: ectx: label, entry (gctServiceJSON), group (GoogleCloudTranslate)
 #: src/scconfig.kcfg:247
-#, fuzzy, kde-format
-#| msgid "Service Account JSON containing private key"
+#, kde-format
 msgid "Service Account JSON containing private key"
 msgstr "JSON obsahující soukromý klíč k servisnímu účtu"
 
@@ -3655,8 +3501,7 @@ msgstr "JSON obsahující soukromý klíč k servisnímu účtu"
 #. i18n: ectx: label, entry (dltLangSource), group (DeepLTranslate)
 #. i18n: ectx: label, entry (mintLangSource), group (MinTTranslate)
 #: src/scconfig.kcfg:250 src/scconfig.kcfg:274 src/scconfig.kcfg:287
-#, fuzzy, kde-format
-#| msgid "source language - cached"
+#, kde-format
 msgid "source language - cached"
 msgstr "zdrojový jazyk - v mezipaměti"
 
@@ -3664,50 +3509,43 @@ msgstr "zdrojový jazyk - v mezipaměti"
 #. i18n: ectx: label, entry (dltLangTrans), group (DeepLTranslate)
 #. i18n: ectx: label, entry (mintLangTrans), group (MinTTranslate)
 #: src/scconfig.kcfg:253 src/scconfig.kcfg:277 src/scconfig.kcfg:290
-#, fuzzy, kde-format
-#| msgid "translation language - cached"
+#, kde-format
 msgid "translation language - cached"
 msgstr "překladový jazyk - v mezipaměti"
 
 #. i18n: ectx: label, entry (gctAccessToken), group (GoogleCloudTranslate)
 #: src/scconfig.kcfg:256
-#, fuzzy, kde-format
-#| msgid "access token - cached"
+#, kde-format
 msgid "access token - cached"
 msgstr "přístupový token - v mezipaměti"
 
 #. i18n: ectx: label, entry (gctTokenExpires), group (GoogleCloudTranslate)
 #: src/scconfig.kcfg:259
-#, fuzzy, kde-format
-#| msgid "access token expiry - cached"
+#, kde-format
 msgid "access token expiry - cached"
 msgstr "vypršení přístupového tokenu - v mezipaměti"
 
 #. i18n: ectx: label, entry (gctTokenType), group (GoogleCloudTranslate)
 #: src/scconfig.kcfg:262
-#, fuzzy, kde-format
-#| msgid "access token type - cached"
+#, kde-format
 msgid "access token type - cached"
 msgstr "typ přístupového tokenu - v mezipaměti"
 
 #. i18n: ectx: label, entry (dltAuthKey), group (DeepLTranslate)
 #: src/scconfig.kcfg:268
-#, fuzzy, kde-format
-#| msgid "DeepL API authentication key"
+#, kde-format
 msgid "DeepL API authentication key"
 msgstr "Autentizační klíč pro DeepL API"
 
 #. i18n: ectx: label, entry (dltApiDomain), group (DeepLTranslate)
 #: src/scconfig.kcfg:271
-#, fuzzy, kde-format
-#| msgid "DeepL API domain name"
+#, kde-format
 msgid "DeepL API domain name"
 msgstr "Doména DeepL API"
 
 #. i18n: ectx: label, entry (mintURLPrefix), group (MinTTranslate)
 #: src/scconfig.kcfg:283
-#, fuzzy, kde-format
-#| msgid "MinT API URL prefix"
+#, kde-format
 msgid "MinT API URL prefix"
 msgstr "Předpona URL API MinT"
 
@@ -3873,78 +3711,67 @@ msgstr "Nástroje"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, ScriptsManager)
 #: src/scripting/scriptsmanager.ui:14
-#, fuzzy, kde-format
-#| msgid "Scripts Manager"
+#, kde-format
 msgid "Scripts Manager"
 msgstr "Správce skriptů"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, btnCreate)
 #: src/scripting/scriptsmanager.ui:29
-#, fuzzy, kde-format
-#| msgid "Creates a new script file."
+#, kde-format
 msgid "Creates a new script file."
 msgstr "Vytvořit prázdný skript."
 
 #. i18n: ectx: property (text), widget (QPushButton, btnCreate)
 #: src/scripting/scriptsmanager.ui:32
-#, fuzzy, kde-format
-#| msgid "Create..."
+#, kde-format
 msgid "Create..."
 msgstr "Vytvořit..."
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, btnAdd)
 #: src/scripting/scriptsmanager.ui:42
-#, fuzzy, kde-format
-#| msgid "Copies an existing script from a specified location."
+#, kde-format
 msgid "Copies an existing script from a specified location."
 msgstr "Zkopíruje existující skript z určeného umístění."
 
 #. i18n: ectx: property (text), widget (QPushButton, btnAdd)
 #: src/scripting/scriptsmanager.ui:45
-#, fuzzy, kde-format
-#| msgid "Add..."
+#, kde-format
 msgid "Add..."
 msgstr "Přidat..."
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, btnRemove)
 #: src/scripting/scriptsmanager.ui:55
-#, fuzzy, kde-format
-#| msgid "Sends the selected script to the trash."
+#, kde-format
 msgid "Sends the selected script to the trash."
 msgstr "Pošle označený skript do koše."
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, btnEdit)
 #: src/scripting/scriptsmanager.ui:68
-#, fuzzy, kde-format
-#| msgid "Opens the selected script with an external editor."
+#, kde-format
 msgid "Opens the selected script with an external editor."
 msgstr "Otevře označený skript externím editorem."
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, btnRun)
 #: src/scripting/scriptsmanager.ui:97
-#, fuzzy, kde-format
-#| msgid "Executes the selected script."
+#, kde-format
 msgid "Executes the selected script."
 msgstr "Spustit označený skript."
 
 #. i18n: ectx: property (text), widget (QPushButton, btnRun)
 #: src/scripting/scriptsmanager.ui:100
-#, fuzzy, kde-format
-#| msgid "Run"
+#, kde-format
 msgid "Run"
 msgstr "Spustit"
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, btnRefresh)
 #: src/scripting/scriptsmanager.ui:126
-#, fuzzy, kde-format
-#| msgid "Reloads the installed scripts list."
+#, kde-format
 msgid "Reloads the installed scripts list."
 msgstr "Obnovit seznam nainstalovaných skriptů."
 
 #. i18n: ectx: property (text), widget (QPushButton, btnRefresh)
 #: src/scripting/scriptsmanager.ui:129
-#, fuzzy, kde-format
-#| msgid "Refresh"
+#, kde-format
 msgid "Refresh"
 msgstr "Obnov"
 
@@ -3952,8 +3779,7 @@ msgstr "Obnov"
 #. i18n: ectx: property (toolTip), widget (QLabel, label_acousticModelPath)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfig.kcfg:11
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:65
-#, fuzzy, kde-format
-#| msgid "Directory containing acoustic model files"
+#, kde-format
 msgid "Directory containing acoustic model files"
 msgstr "Adresář obsahující soubory akustických modelů"
 
@@ -3961,8 +3787,7 @@ msgstr "Adresář obsahující soubory akustických modelů"
 #. i18n: ectx: property (toolTip), widget (QLabel, label_trigramModelFile)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfig.kcfg:15
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:39
-#, fuzzy, kde-format
-#| msgid "Word trigram language model input file"
+#, kde-format
 msgid "Word trigram language model input file"
 msgstr "Vstupní soubor trigramového slovního jazykového modelu"
 
@@ -3970,8 +3795,7 @@ msgstr "Vstupní soubor trigramového slovního jazykového modelu"
 #. i18n: ectx: property (toolTip), widget (QLabel, label_lexiconFile)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfig.kcfg:19
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:26
-#, fuzzy, kde-format
-#| msgid "Main pronunciation dictionary (lexicon) input file"
+#, kde-format
 msgid "Main pronunciation dictionary (lexicon) input file"
 msgstr "Hlavní vstupní soubor slovníku výslovnosti (lexikonu)"
 
@@ -3979,8 +3803,7 @@ msgstr "Hlavní vstupní soubor slovníku výslovnosti (lexikonu)"
 #. i18n: ectx: property (toolTip), widget (QLabel, label_vadPostSpeech)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfig.kcfg:24
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:152
-#, fuzzy, kde-format
-#| msgid "Num of silence frames to keep after speech to silence transition"
+#, kde-format
 msgid "Num of silence frames to keep after speech to silence transition"
 msgstr "Počet snímků ticha, které se mají zachovat po přechodu z řeči do ticha"
 
@@ -3988,8 +3811,7 @@ msgstr "Počet snímků ticha, které se mají zachovat po přechodu z řeči do
 #. i18n: ectx: property (toolTip), widget (QLabel, label_vadPreSpeech)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfig.kcfg:28
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:139
-#, fuzzy, kde-format
-#| msgid "Num of speech frames to keep before silence to speech transition"
+#, kde-format
 msgid "Num of speech frames to keep before silence to speech transition"
 msgstr ""
 "Počet snímků řeči, které se mají zachovat před přechodem z ticha do řeči"
@@ -3998,8 +3820,7 @@ msgstr ""
 #. i18n: ectx: property (toolTip), widget (QLabel, label_vadStartSpeech)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfig.kcfg:32
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:165
-#, fuzzy, kde-format
-#| msgid "Num of speech frames to trigger VAD from silence to speech"
+#, kde-format
 msgid "Num of speech frames to trigger VAD from silence to speech"
 msgstr ""
 "Počet snímků řeči, po kterých se spustí detekce hlasové aktivity při "
@@ -4011,10 +3832,7 @@ msgstr ""
 #: src/speechplugins/pocketsphinx/pocketsphinxconfig.kcfg:36
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:106
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:126
-#, fuzzy, kde-format
-#| msgid ""
-#| "Threshold for decision between noise and silence frames. Log-ratio "
-#| "between signal level and noise level"
+#, kde-format
 msgid ""
 "Threshold for decision between noise and silence frames. Log-ratio between "
 "signal level and noise level"
@@ -4036,40 +3854,31 @@ msgstr "Trigramové modely"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpModel)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:20
-#, fuzzy, kde-format
-#| msgid "Speech Recognition Model"
+#, kde-format
 msgid "Speech Recognition Model"
 msgstr "Model rozpoznávání řeči"
 
 #. i18n: ectx: property (text), widget (QLabel, label_lexiconFile)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:29
-#, fuzzy, kde-format
-#| msgid "Pronunciation Dictionary (Lexicon)"
+#, kde-format
 msgid "Pronunciation Dictionary (Lexicon)"
 msgstr "Slovník výslovnosti (Lexikon)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_trigramModelFile)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:42
-#, fuzzy, kde-format
-#| msgid "Trigram Model"
+#, kde-format
 msgid "Trigram Model"
 msgstr "Trigramový model"
 
 #. i18n: ectx: property (text), widget (QLabel, label_acousticModelPath)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:68
-#, fuzzy, kde-format
-#| msgid "Acoustic Model"
+#, kde-format
 msgid "Acoustic Model"
 msgstr "Akustický model"
 
 #. i18n: ectx: property (text), widget (QLabel, label_modelInfoText)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:78
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p align=\"center\">Acoustic and Language Models can "
-#| "be downloaded from <a href=\"https://cmusphinx.github.io/wiki/download/"
-#| "\"><span style=\" text-decoration: underline; color:#007af4;\">CMU "
-#| "Sphinx</span></a></p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p align=\"center\">Acoustic and Language Models can be "
 "downloaded from <a href=\"https://cmusphinx.github.io/wiki/download/\"><span "
@@ -4083,36 +3892,31 @@ msgstr ""
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpVAD)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:100
-#, fuzzy, kde-format
-#| msgid "Voice Activity Detection"
+#, kde-format
 msgid "Voice Activity Detection"
 msgstr "Detekce hlasové činnosti"
 
 #. i18n: ectx: property (text), widget (QLabel, label_vadTreshold)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:129
-#, fuzzy, kde-format
-#| msgid "Noise Threshold"
+#, kde-format
 msgid "Noise Threshold"
 msgstr "Práh šumu"
 
 #. i18n: ectx: property (text), widget (QLabel, label_vadPreSpeech)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:142
-#, fuzzy, kde-format
-#| msgid "Pre Speech Frames"
+#, kde-format
 msgid "Pre Speech Frames"
 msgstr "Hlasové snímky před"
 
 #. i18n: ectx: property (text), widget (QLabel, label_vadPostSpeech)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:155
-#, fuzzy, kde-format
-#| msgid "Post Speech Frames"
+#, kde-format
 msgid "Post Speech Frames"
 msgstr "Hlasové snímky po"
 
 #. i18n: ectx: property (text), widget (QLabel, label_vadStartSpeech)
 #: src/speechplugins/pocketsphinx/pocketsphinxconfigwidget.ui:168
-#, fuzzy, kde-format
-#| msgid "Start Speech Frames"
+#, kde-format
 msgid "Start Speech Frames"
 msgstr "Spustit hlasové snímky"
 
@@ -4147,78 +3951,67 @@ msgstr ""
 
 #. i18n: ectx: Menu (file)
 #: src/subtitlecomposerui.rc:5
-#, fuzzy, kde-format
-#| msgid "&File"
+#, kde-format
 msgid "&File"
 msgstr "&Soubor"
 
 #. i18n: ectx: Menu (translation)
 #: src/subtitlecomposerui.rc:20
-#, fuzzy, kde-format
-#| msgid "Translation"
+#, kde-format
 msgid "Translation"
 msgstr "Překlad"
 
 #. i18n: ectx: Menu (edit)
 #: src/subtitlecomposerui.rc:33
-#, fuzzy, kde-format
-#| msgid "&Edit"
+#, kde-format
 msgid "&Edit"
 msgstr "&Uprav"
 
 #. i18n: ectx: Menu (texts)
 #: src/subtitlecomposerui.rc:56
-#, fuzzy, kde-format
-#| msgid "&Texts"
+#, kde-format
 msgid "&Texts"
 msgstr "&Texty"
 
 #. i18n: ectx: Menu (styles)
 #: src/subtitlecomposerui.rc:67
-#, fuzzy, kde-format
-#| msgid "St&yles"
+#, kde-format
 msgid "St&yles"
 msgstr "St&yly"
 
 #. i18n: ectx: Menu (times)
 #: src/subtitlecomposerui.rc:77
-#, fuzzy, kde-format
-#| msgid "T&imes"
+#, kde-format
 msgid "T&imes"
 msgstr "Č&asy"
 
 #. i18n: ectx: Menu (errors)
 #: src/subtitlecomposerui.rc:98
-#, fuzzy, kde-format
-#| msgid "E&rrors"
+#, kde-format
 msgid "E&rrors"
 msgstr "Chy&by"
 
 #. i18n: ectx: Menu (video)
 #: src/subtitlecomposerui.rc:107
-#, fuzzy, kde-format
-#| msgid "&Video"
+#, kde-format
 msgid "&Video"
 msgstr "&Video"
 
 #. i18n: ectx: Menu (tools)
 #: src/subtitlecomposerui.rc:142
-#, fuzzy, kde-format
-#| msgid "T&ools"
+#, kde-format
 msgid "T&ools"
 msgstr "&Nástroje"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: src/subtitlecomposerui.rc:147
-#, fuzzy, kde-format
-#| msgid "Main Toolbar"
+#, kde-format
 msgid "Main Toolbar"
 msgstr "Hlavní panel nástrojů"
 
 #. i18n: ectx: ToolBar (editToolBar)
 #: src/subtitlecomposerui.rc:158
-#, fuzzy, kde-format
-#| msgid "Edit Toolbar"
+#, kde-format
 msgid "Edit Toolbar"
 msgstr "Upravit panel nástrojů"
 
@@ -4276,38 +4069,31 @@ msgstr "Překládám řádky..."
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpAuth)
 #: src/translate/deeplengine.ui:17 src/translate/googlecloudengine.ui:17
-#, fuzzy, kde-format
-#| msgid "Authentication"
+#, kde-format
 msgid "Authentication"
 msgstr "Ověření"
 
 #. i18n: ectx: property (text), widget (QLabel, labAuthKey)
 #: src/translate/deeplengine.ui:23
-#, fuzzy, kde-format
-#| msgid "Authentication Key:"
+#, kde-format
 msgid "Authentication Key:"
 msgstr "Ověřovací klíč:"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnConnect)
 #: src/translate/deeplengine.ui:33
-#, fuzzy, kde-format
-#| msgid "Connect"
+#, kde-format
 msgid "Connect"
 msgstr "Připojit se"
 
 #. i18n: ectx: property (text), widget (QLabel, labApiDomain)
 #: src/translate/deeplengine.ui:66
-#, fuzzy, kde-format
-#| msgid "API Domain:"
+#, kde-format
 msgid "API Domain:"
 msgstr "Doména API:"
 
 #. i18n: ectx: property (text), widget (QLabel, labHelp)
 #: src/translate/deeplengine.ui:82
-#, fuzzy, kde-format
-#| msgid ""
-#| "You need to <a href=\"https://www.deepl.com/pro-api\">create an account</"
-#| "a> on DeepL website and paste your API authentication key below."
+#, kde-format
 msgid ""
 "You need to <a href=\"https://www.deepl.com/pro-api\">create an account</a> "
 "on DeepL website and paste your API authentication key below."
@@ -4318,16 +4104,14 @@ msgstr ""
 #. i18n: ectx: property (text), widget (QLabel, labSource)
 #: src/translate/deeplengine.ui:110 src/translate/googlecloudengine.ui:97
 #: src/translate/mintengine.ui:98
-#, fuzzy, kde-format
-#| msgid "Source language:"
+#, kde-format
 msgid "Source language:"
 msgstr "Původní jazyk:"
 
 #. i18n: ectx: property (text), widget (QLabel, labTranslation)
 #: src/translate/deeplengine.ui:120 src/translate/googlecloudengine.ui:107
 #: src/translate/mintengine.ui:108
-#, fuzzy, kde-format
-#| msgid "Translate to:"
+#, kde-format
 msgid "Translate to:"
 msgstr "Přeložit do:"
 
@@ -4359,29 +4143,19 @@ msgstr "Chyba při analýze JSON ze souboru '%1'"
 
 #. i18n: ectx: property (text), widget (QLabel, labelServiceJSON)
 #: src/translate/googlecloudengine.ui:23
-#, fuzzy, kde-format
-#| msgid "Service Account's Private Key JSON:"
+#, kde-format
 msgid "Service Account's Private Key JSON:"
 msgstr "Soukromý klíč servisního účtu (JSON):"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnLogin)
 #: src/translate/googlecloudengine.ui:36
-#, fuzzy, kde-format
-#| msgid "Login"
+#, kde-format
 msgid "Login"
 msgstr "Přihlášení"
 
 #. i18n: ectx: property (text), widget (QLabel, labHelp)
 #: src/translate/googlecloudengine.ui:62
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p>You need to <a href=\"https://developers.google.com/identity/protocols/"
-#| "oauth2/service-account#creatinganaccount\">create a Service Account</a> "
-#| "in Google Cloud Console and provide public/private key JSON file below.</"
-#| "p><p>The Service Account needs to be assigned <span style=\" text-"
-#| "decoration: underline;\">Cloud Translation API User</span> role on IAM "
-#| "page or must be granted access to the Google's Cloud Translation APIs in "
-#| "a different manner.</p>"
+#, kde-format
 msgid ""
 "<p>You need to <a href=\"https://developers.google.com/identity/protocols/"
 "oauth2/service-account#creatinganaccount\">create a Service Account</a> in "
@@ -4406,33 +4180,25 @@ msgstr "Chyba nástroje MinT"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpAuth)
 #: src/translate/mintengine.ui:17
-#, fuzzy, kde-format
-#| msgid "API Server"
+#, kde-format
 msgid "API Server"
 msgstr "Server API"
 
 #. i18n: ectx: property (text), widget (QLabel, labApiURLPrefix)
 #: src/translate/mintengine.ui:40
-#, fuzzy, kde-format
-#| msgid "Service URL:"
+#, kde-format
 msgid "Service URL:"
 msgstr "URL služby:"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnUpdate)
 #: src/translate/mintengine.ui:50
-#, fuzzy, kde-format
-#| msgid "Update"
+#, kde-format
 msgid "Update"
 msgstr "Aktualizovat"
 
 #. i18n: ectx: property (text), widget (QLabel, labHelp)
 #: src/translate/mintengine.ui:76
-#, fuzzy, kde-format
-#| msgid ""
-#| "You need to provide an URL to a MinT machine translation system API. You "
-#| "can <a href=\"https://gerrit.wikimedia.org/g/mediawiki/services/"
-#| "machinetranslation\">setup your own service</a> or use some <a href="
-#| "\"https://translate.wmcloud.org/\">public API</a>."
+#, kde-format
 msgid ""
 "You need to provide an URL to a MinT machine translation system API. You can "
 "<a href=\"https://gerrit.wikimedia.org/g/mediawiki/services/"
